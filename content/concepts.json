@@ -1,0 +1,383 @@
+{
+  "_about": "Reusable mini-lessons. 'intro' = taught from zero the first time; 'recap' = one-line reminder afterwards. Each beat: title, show (screen text), optional say (spoken text; default = title + show), optional sound (big pronunciation line). STYLE (English): no Arabic jargon. Describe marks by shape and sound. Arabic names at most once, as an optional side note.",
+
+  "harakat": {
+    "name": { "en": "Vowel marks", "bn": "হরকত (যবর, যের, পেশ)" },
+    "intro": [
+      {
+        "title": { "en": "Small marks show the vowel", "bn": "ছোট ছোট দাগ = আওয়াজ" },
+        "show": {
+          "en": "Arabic letters are sounds like b, s or m. The vowel after them (a, i or u) is shown by a small mark above or below the letter.",
+          "bn": "আরবি হরফের উপরে বা নিচে ছোট ছোট দাগ থাকে। এই দাগ বলে দেয় হরফটার পরে কোন আওয়াজ বলতে হবে: আ, ই না উ।"
+        }
+      },
+      {
+        "title": { "en": "The three marks", "bn": "তিনটা দাগ মনে রাখো" },
+        "show": {
+          "en": "Line on top → 'a' (as in 'cat')\nLine underneath → 'i' (as in 'bit')\nLittle curl on top → 'u' (as in 'put')",
+          "bn": "হরফের উপরে ছোট দাগ (যবর) → 'আ'\nহরফের নিচে ছোট দাগ (যের) → 'ই'\nহরফের উপরে ছোট্ট প্যাঁচ (পেশ) → 'উ'"
+        },
+        "sound": { "en": "◌َ a  ·  ◌ِ i  ·  ◌ُ u", "bn": "◌َ আ  ·  ◌ِ ই  ·  ◌ُ উ" },
+        "say": {
+          "en": "The three marks. A small line on top of a letter means 'a', as in cat. A small line underneath means 'i', as in bit. A little curl on top means 'u', as in put.",
+          "bn": "তিনটা দাগ মনে রাখো। হরফের উপরে ছোট দাগকে বলে যবর। যবর হলে 'আ' আওয়াজ হয়। হরফের নিচে ছোট দাগকে বলে যের। যের হলে 'ই' আওয়াজ হয়। আর উপরে ছোট্ট প্যাঁচকে বলে পেশ। পেশ হলে 'উ' আওয়াজ হয়।"
+        }
+      },
+      {
+        "title": { "en": "Names are optional", "bn": "নামগুলো" },
+        "show": {
+          "en": "Teachers call these marks fatha, kasra and damma. You don't need to remember the names. Just remember: on top = a, underneath = i, curl = u.",
+          "bn": "এই তিনটার নাম যবর, যের আর পেশ। আরবিতে বলে ফাতহা, কাসরা আর দাম্মা। নামের চেয়ে আওয়াজটা মনে রাখা বেশি জরুরি।"
+        }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: vowel marks", "bn": "দাগগুলো মনে আছে?" },
+      "show": { "en": "Line on top = 'a'. Line underneath = 'i'. Curl on top = 'u'.",
+                "bn": "উপরে দাগ = 'আ' (যবর)। নিচে দাগ = 'ই' (যের)। উপরে প্যাঁচ = 'উ' (পেশ)।" }
+    }
+  },
+
+  "sukun": {
+    "name": { "en": "The little circle (no vowel)", "bn": "জযম (সুকূন)" },
+    "intro": [
+      {
+        "title": { "en": "The little circle", "bn": "ছোট্ট গোল চিহ্ন" },
+        "show": {
+          "en": "Some letters have a tiny circle on top. The circle means: no vowel here.",
+          "bn": "এই হরফের উপরে ছোট্ট গোল চিহ্নটা দেখছ? এটাকে বলে জযম। জযম মানে: এখানে কোনো হরকত নেই।"
+        }
+      },
+      {
+        "title": { "en": "Say just the letter", "bn": "শুধু হরফটা বলো" },
+        "show": {
+          "en": "Don't add 'a', 'i' or 'u' after it. Say only the letter's own sound, short and clean, like the 's' in 'best'.",
+          "bn": "এর পরে 'আ', 'ই' বা 'উ' কিছুই বলবে না। শুধু হরফের নিজের আওয়াজটা, ছোট আর পরিষ্কার করে।"
+        }
+      },
+      {
+        "title": { "en": "It joins the letter before", "bn": "আগের হরফের সাথে লেগে যায়" },
+        "show": {
+          "en": "A letter with a circle can't stand on its own. It joins onto the letter before it, and the two make one sound together.\n(Its Arabic name is sukun. You don't need to remember it.)",
+          "bn": "জযমওয়ালা হরফ একা দাঁড়াতে পারে না। সে আগের হরফের সাথে লেগে যায়, আর দুটো মিলে একটা টুকরো আওয়াজ হয়।"
+        },
+        "say": {
+          "en": "It joins the letter before. A letter with a circle can't stand on its own. It joins onto the letter before it, and the two make one sound together.",
+          "bn": "আগের হরফের সাথে লেগে যায়। জযমওয়ালা হরফ একা দাঁড়াতে পারে না। সে আগের হরফের সাথে লেগে যায়, আর দুটো মিলে একটা টুকরো আওয়াজ হয়।"
+        }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: the little circle", "bn": "আবার জযম" },
+      "show": { "en": "Little circle = no vowel. Join it to the letter before.",
+                "bn": "ছোট্ট গোল চিহ্ন = কোনো হরকত নেই। আগের হরফের সাথে লাগিয়ে পড়ো।" }
+    }
+  },
+
+  "hamzat_wasl": {
+    "name": { "en": "The joining alif", "bn": "হামযাতুল ওয়াসল" },
+    "intro": [
+      {
+        "title": { "en": "The joining alif", "bn": "একটা বিশেষ আলিফ" },
+        "show": {
+          "en": "Look at this alif. It has a tiny loop on top. It's a special 'joining' alif.",
+          "bn": "এই আলিফটা দেখো। এর মাথায় ছোট্ট একটা চিহ্ন আছে, ছোট ص-এর মতো। এটাকে বলে হামযাতুল ওয়াসল, মানে মিলিয়ে দেওয়ার আলিফ।"
+        },
+        "say": {
+          "en": "The joining alif. Look at this {ar:أَلِف}. It has a tiny loop on top. It's a special joining alif.",
+          "bn": "একটা বিশেষ আলিফ। এই আলিফটা দেখো। এর মাথায় ছোট্ট একটা চিহ্ন আছে। এটাকে বলে হামযাতুল ওয়াসল, মানে মিলিয়ে দেওয়ার আলিফ।"
+        }
+      },
+      {
+        "title": { "en": "Silent when you read on", "bn": "এটা একটা সাঁকোর মতো" },
+        "show": {
+          "en": "If you START reading at this word, you say it. But when you're reading straight on from the word before, it's silent. Skip it, and join the two words together.",
+          "bn": "তুমি যদি এই শব্দ থেকেই পড়া শুরু করো, তাহলে এটা পড়বে। কিন্তু আগের শব্দ থেকে টানা পড়ে আসলে এটা একদম চুপ। তুমি শুধু এর উপর দিয়ে লাফিয়ে চলে যাবে।"
+        }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: the joining alif", "bn": "আবার হামযাতুল ওয়াসল" },
+      "show": { "en": "Reading on from the word before? Then this alif is silent. Skip it.",
+                "bn": "আগের শব্দ থেকে টানা পড়ছ? তাহলে ٱ চুপ। এর উপর দিয়ে লাফিয়ে যাও।" },
+      "say": { "en": "Quick reminder: the joining alif. You're reading on from the word before, so it's silent. Skip it.",
+               "bn": "আবার হামযাতুল ওয়াসল। তুমি আগের শব্দ থেকে টানা পড়ছ, তাই এটা চুপ। এর উপর দিয়ে লাফিয়ে যাও।" }
+    }
+  },
+
+  "shadda": {
+    "name": { "en": "The little 'w' (double letter)", "bn": "তাশদীদ" },
+    "intro": [
+      {
+        "title": { "en": "The little 'w'", "bn": "ছোট্ট 'w'-এর মতো চিহ্ন" },
+        "show": {
+          "en": "This small mark looks like a tiny 'w' on top of the letter. It means: say this letter twice.",
+          "bn": "এই চিহ্নটা দেখতে ছোট্ট ইংরেজি 'w'-এর মতো। এটাকে বলে তাশদীদ। তাশদীদ মানে: হরফটা দুইবার বলো।"
+        }
+      },
+      {
+        "title": { "en": "Say it twice", "bn": "দুইবার বলো" },
+        "show": {
+          "en": "The letter first closes the sound before it, then you say it again with its vowel. Like 'ab-ba': you hear the 'b' twice. Press on it a little, and don't rush.\n(Its Arabic name is shadda.)",
+          "bn": "তাশদীদওয়ালা হরফ প্রথমবার আগের আওয়াজের সাথে জযমের মতো লেগে যায়, তারপর আবার নিজের হরকত দিয়ে বলা হয়। যেমন 'আব্‌-বা': এখানে 'ব' দুইবার। একটু চাপ দিয়ে পড়ো, তাড়াহুড়া করো না।"
+        },
+        "say": {
+          "en": "Say it twice. The letter first closes the sound before it, then you say it again with its vowel. Like {ar:أَبَّا}: you hear the b twice. Press on it a little, and don't rush.",
+          "bn": "দুইবার বলো। তাশদীদওয়ালা হরফ প্রথমবার আগের আওয়াজের সাথে লেগে যায়, তারপর আবার নিজের হরকত দিয়ে বলা হয়। যেমন {ar:أَبَّا}: এখানে ব দুইবার। একটু চাপ দিয়ে পড়ো, তাড়াহুড়া করো না।"
+        },
+        "sound": { "en": "ab-ba", "bn": "আব্‌-বা" }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: the little 'w'", "bn": "আবার তাশদীদ" },
+      "show": { "en": "Little 'w' = say the letter twice. Press on it.",
+                "bn": "ছোট্ট 'w' চিহ্ন = হরফটা দুইবার বলো। একটু চাপ দাও।" }
+    }
+  },
+
+  "counting": {
+    "name": { "en": "Stretching and counting", "bn": "টান আর গোনা" },
+    "intro": [
+      {
+        "title": { "en": "Some sounds are stretched", "bn": "কিছু আওয়াজ টেনে পড়তে হয়" },
+        "show": {
+          "en": "In the Quran, some vowel sounds are held longer, like 'aa' instead of 'a'. We call this stretching.",
+          "bn": "কুরআনে কিছু আওয়াজ লম্বা করে পড়তে হয়। একে বলে টান। আরবিতে বলে মাদ্দ।"
+        }
+      },
+      {
+        "title": { "en": "Count it on your fingers", "bn": "কতটুকু? গুনে মাপি" },
+        "show": {
+          "en": "We measure how long to hold a sound by counting. One count is about the time it takes to fold one finger. A normal stretch is 2 counts.",
+          "bn": "টান আমরা গুনে মাপি।\n১ হরকত = একটা আঙুল ভাঁজ করতে যতক্ষণ লাগে।\n১ আলিফ = ২ হরকত = দুইটা আঙুল ভাঁজ।"
+        },
+        "say": {
+          "en": "Count it on your fingers. We measure how long to hold a sound by counting. One count is about the time it takes to fold one finger. A normal stretch is two counts. Fold, fold.",
+          "bn": "কতটুকু টানব? টান আমরা গুনে মাপি। এক হরকত মানে একটা আঙুল ভাঁজ করতে যতক্ষণ লাগে। এক আলিফ মানে দুই হরকত। তাই এক আলিফ টান মানে দুইটা আঙুল ভাঁজ করার সময়।"
+        },
+        "sound": { "en": "☝️☝️ normal stretch = 2 counts", "bn": "১ আলিফ = ☝️☝️ ২ হরকত" }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: counting", "bn": "গোনা মনে আছে?" },
+      "show": { "en": "Normal stretch = 2 counts (fold two fingers).", "bn": "১ আলিফ = ২ হরকত = দুইটা আঙুল ভাঁজ।" }
+    }
+  },
+
+  "madd_letters": {
+    "name": { "en": "Stretching letters", "bn": "মাদ্দের হরফ (মাদ্দে তবয়ী)" },
+    "intro": [
+      {
+        "title": { "en": "The stretching letters", "bn": "টানের হরফ" },
+        "show": {
+          "en": "Three letters stretch the vowel before them:\n• ا (alif) after a line on top → 'aa'\n• ي (ya) with no mark, after a line underneath → 'ee'\n• و (waw) with no mark, after a curl → 'oo'",
+          "bn": "তিনটা হরফ টান তৈরি করে:\n• যবরের পরে আলিফ (ا)\n• যেরের পরে চিহ্ন ছাড়া ইয়া (ي)\n• পেশের পরে চিহ্ন ছাড়া ওয়াও (و)"
+        },
+        "say": {
+          "en": "The stretching letters. Three letters stretch the vowel before them. {ar:أَلِف}, after a line on top, makes a long 'a', like {ar:بَا}. {ar:يَاء} with no mark, after a line underneath, makes a long 'ee', like {ar:بِي}. And {ar:وَاو} with no mark, after a curl, makes a long 'oo', like {ar:بُو}.",
+          "bn": "টানের হরফ। তিনটা হরফ টান তৈরি করে। যবরের পরে আলিফ, যেমন {ar:بَا}। যেরের পরে চিহ্ন ছাড়া ইয়া, যেমন {ar:بِي}। আর পেশের পরে চিহ্ন ছাড়া ওয়াও, যেমন {ar:بُو}।"
+        }
+      },
+      {
+        "title": { "en": "The mini alif", "bn": "খাড়া যবর" },
+        "show": {
+          "en": "Sometimes the alif is written tiny, as a short standing line above a letter. It works just like a normal alif, so stretch it.",
+          "bn": "কখনো আলিফটা ছোট করে লেখা থাকে, হরফের উপরে খাড়া একটা দাগ হিসেবে। একে বলে খাড়া যবর। এটাও পুরো আলিফের মতোই কাজ করে।"
+        }
+      },
+      {
+        "title": { "en": "How long?", "bn": "১ আলিফ টানো" },
+        "show": {
+          "en": "Hold these stretches for 2 counts. Not shorter, not longer.",
+          "bn": "টানের হরফ দেখলে ঠিক ১ আলিফ (২ হরকত) টানবে। কমও না, বেশিও না। একে বলে মাদ্দে তবয়ী, মানে স্বাভাবিক টান।"
+        }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: stretching letters", "bn": "টানের হরফ" },
+      "show": { "en": "Stretching letter → hold it for 2 counts.", "bn": "টানের হরফ → ১ আলিফ (২ হরকত) টানো।" }
+    }
+  },
+
+  "heavy_light": {
+    "name": { "en": "Heavy and light sounds", "bn": "পুর আর বারিক" },
+    "intro": [
+      {
+        "title": { "en": "Heavy or light", "bn": "পুর না বারিক?" },
+        "show": {
+          "en": "Some letters can be said two ways: HEAVY or LIGHT.",
+          "bn": "কিছু হরফ দুইভাবে পড়া যায়: পুর (মোটা) অথবা বারিক (চিকন)।"
+        }
+      },
+      {
+        "title": { "en": "How to do each one", "bn": "কীভাবে বলবে" },
+        "show": {
+          "en": "Heavy: lift the back of your tongue and fill your mouth. The sound comes out deep and full.\nLight: keep your mouth relaxed. The sound stays thin.",
+          "bn": "পুর: জিভের পেছনের দিকটা উঁচু করো, মুখ ভরে বলো। আওয়াজ গভীর আর গোল হয়।\nবারিক: মুখ আলগা রাখো। আওয়াজ পাতলা থাকে।"
+        }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: heavy and light", "bn": "পুর আর বারিক" },
+      "show": { "en": "Heavy = full mouth, deep. Light = relaxed, thin.", "bn": "পুর = মুখ ভরে, গভীর। বারিক = আলগা, পাতলা।" }
+    }
+  },
+
+  "allah_lam": {
+    "name": { "en": "The 'll' in Allah's name", "bn": "আল্লাহ নামের লাম" },
+    "intro": [
+      {
+        "title": { "en": "The 'll' in Allah's name", "bn": "আল্লাহ নামের বিশেষ নিয়ম" },
+        "show": {
+          "en": "The 'll' in the name Allah can be heavy or light. It depends on the vowel sound just before it.",
+          "bn": "আল্লাহ নামের লাম পুর হতে পারে, বারিকও হতে পারে। সেটা নির্ভর করে ঠিক আগের আওয়াজের উপর।"
+        },
+        "say": {
+          "en": "The l in the name {ar:اللَّه} can be heavy or light. It depends on the vowel sound just before it.",
+          "bn": "{ar:اللَّه} নামের লাম পুর হতে পারে, বারিকও হতে পারে। সেটা নির্ভর করে ঠিক আগের আওয়াজের উপর।"
+        }
+      },
+      {
+        "title": { "en": "After 'a' or 'u' → heavy", "bn": "আগে 'আ' বা 'উ' → পুর" },
+        "show": {
+          "en": "If the sound before it is 'a' or 'u', the 'll' is heavy, with a full mouth. Like in 'Allaahu akbar'.",
+          "bn": "আগের আওয়াজ যদি 'আ' বা 'উ' হয়, তাহলে লাম পুর, মুখ ভরে। যেমন 'আল্লাহু আকবার'।"
+        },
+        "say": {
+          "en": "After 'a' or 'u', it's heavy. If the sound before it is 'a' or 'u', the l is heavy, with a full mouth. Like in {ar:اللَّهُ أَكْبَر}.",
+          "bn": "আগের আওয়াজ যদি 'আ' বা 'উ' হয়, তাহলে লাম পুর, মুখ ভরে। যেমন {ar:اللَّهُ أَكْبَر}।"
+        }
+      },
+      {
+        "title": { "en": "After 'i' → light", "bn": "আগে 'ই' → বারিক" },
+        "show": {
+          "en": "If the sound before it is 'i', the 'll' is light and thin. Like in 'bismillaah'.",
+          "bn": "আগের আওয়াজ যদি 'ই' (যের) হয়, তাহলে লাম বারিক, চিকন করে। যেমন 'বিস্‌মিল্লাহ' বা 'লিল্লাহ'।"
+        },
+        "say": {
+          "en": "After 'i', it's light. If the sound before it is 'i', the l is light and thin. Like in {ar:بِسْمِ اللَّه}.",
+          "bn": "আগের আওয়াজ যদি 'ই' হয়, তাহলে লাম বারিক, চিকন করে। যেমন {ar:بِسْمِ اللَّه}, বা {ar:لِلَّه}।"
+        }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: Allah's 'll'", "bn": "আল্লাহ নামের লাম" },
+      "show": { "en": "'a' or 'u' before it → heavy. 'i' before it → light.", "bn": "আগে 'আ' বা 'উ' → পুর। আগে 'ই' → বারিক।" },
+      "say": { "en": "Quick reminder: the l in {ar:اللَّه}. 'a' or 'u' before it: heavy. 'i' before it: light.",
+               "bn": "{ar:اللَّه} নামের লাম মনে আছে? আগে 'আ' বা 'উ' থাকলে পুর। আগে 'ই' থাকলে বারিক।" }
+    }
+  },
+
+  "lam_shamsiyyah": {
+    "name": { "en": "The silent 'l'", "bn": "চুপ লাম (শামসী হরফ)" },
+    "intro": [
+      {
+        "title": { "en": "'al' means 'the'", "bn": "'আল' মানে 'টি/টা'" },
+        "show": {
+          "en": "Many words start with 'al'. It means 'the'.",
+          "bn": "অনেক শব্দ ٱل ('আল') দিয়ে শুরু হয়। এর মানে 'টি' বা 'টা', যেমন 'বইটা'।"
+        },
+        "say": { "en": "'al' means 'the'. Many words start with al. It means 'the'.",
+                 "bn": "অনেক শব্দ 'আল' দিয়ে শুরু হয়। এর মানে 'টি' বা 'টা', যেমন 'বইটা'।" }
+      },
+      {
+        "title": { "en": "Sometimes the 'l' is silent", "bn": "কখনো লাম চুপ থাকে" },
+        "show": {
+          "en": "Look at the letter right after the ل. If it has the little 'w', don't say the 'l'. Say the next letter twice instead.\nSo 'al-raḥmaan' is said 'ar-raḥmaan'.",
+          "bn": "কখনো 'আল'-এর লাম একদমই পড়ি না। কীভাবে বুঝবে? লামের ঠিক পরের হরফটা দেখো। ওটাতে যদি তাশদীদ (ছোট্ট 'w') থাকে, তাহলে লাম বাদ দাও আর ওই হরফটা দুইবার বলো।"
+        },
+        "say": {
+          "en": "Sometimes the l is silent. Look at the letter right after the {ar:لَام}. If it has the little w, don't say the l. Say the next letter twice instead. So we don't say the l here, we say {ar:الرَّحْمَٰن}.",
+          "bn": "কখনো লাম চুপ থাকে। কখনো আল-এর লাম একদমই পড়ি না। কীভাবে বুঝবে? লামের ঠিক পরের হরফটা দেখো। ওটাতে যদি তাশদীদ থাকে, তাহলে লাম বাদ দাও আর ওই হরফটা দুইবার বলো।"
+        }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: the silent 'l'", "bn": "আবার চুপ লাম" },
+      "show": { "en": "Little 'w' on the letter after ل → skip the 'l' and double the next letter.",
+                "bn": "লামের পরের হরফে তাশদীদ → লাম বাদ, ওই হরফ দুইবার।" }
+    }
+  },
+
+  "letter_haa": {
+    "name": { "en": "The breathy 'ḥ' (ح)", "bn": "বড় হা (ح)" },
+    "intro": [
+      {
+        "title": { "en": "A different 'h'", "bn": "ح একটা বিশেষ 'হ'" },
+        "show": {
+          "en": "Arabic has two 'h' sounds. ه is a soft, normal 'h'. ح is a stronger, breathy 'h' that English doesn't have.",
+          "bn": "ح (বড় হা) আর ه (ছোট হা) এক না। আমাদের বাংলা 'হ'-এর মতোও না।"
+        },
+        "say": { "en": "A different h. Arabic has two h sounds. {ar:هَاء} is a soft, normal h. {ar:حَاء} is a stronger, breathy h that English doesn't have.",
+                 "bn": "এই হা-টা বিশেষ। এর নাম বড় হা। এটা ছোট হা-এর মতো না, আমাদের বাংলা হ-এর মতোও না।" }
+      },
+      {
+        "title": { "en": "The hot-tea sound", "bn": "গরম চায়ের আওয়াজ" },
+        "show": {
+          "en": "To say ح, tighten the middle of your throat and push air out. It's like the sound you make after sipping very hot tea: 'ḥaaa'.",
+          "bn": "ح আসে গলার মাঝখান থেকে। গলা একটু চেপে বাতাস বের করো। খুব গরম চায়ে চুমুক দেওয়ার পর মুখ দিয়ে যে আওয়াজ বের হয়, 'হাআআ', ঠিক সেরকম।"
+        },
+        "say": { "en": "The hot-tea sound. To say {ar:حَاء}, tighten the middle of your throat and push air out. It's like the sound you make after sipping very hot tea: {ar:حَا}.",
+                 "bn": "গরম চায়ের আওয়াজ। বড় হা আসে গলার মাঝখান থেকে। গলা একটু চেপে বাতাস বের করো। খুব গরম চায়ে চুমুক দেওয়ার পর মুখ দিয়ে যে আওয়াজ বের হয়, ঠিক সেরকম: {ar:حَا}।" },
+        "sound": { "en": "☕ ḥaaa", "bn": "☕ হাআআ" }
+      },
+      {
+        "title": { "en": "Why it matters", "bn": "কেন জরুরি" },
+        "show": {
+          "en": "Mixing up ح and ه can change the meaning of a word. So always make ح from the middle of the throat.",
+          "bn": "ح-কে হালকা 'হ'-এর মতো পড়লে শব্দের মানে বদলে যেতে পারে। তাই ح সবসময় গলার মাঝখান থেকে বলবে।"
+        },
+        "say": { "en": "Why it matters. Mixing up the two h sounds can change the meaning of a word. So always make {ar:حَاء} from the middle of the throat.",
+                 "bn": "কেন জরুরি। বড় হা-কে হালকা হ-এর মতো পড়লে শব্দের মানে বদলে যেতে পারে। তাই বড় হা সবসময় গলার মাঝখান থেকে বলবে।" }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: ح", "bn": "ح মনে আছে?" },
+      "show": { "en": "Middle of the throat, tight and breathy, like after hot tea.", "bn": "গলার মাঝখান থেকে, একটু চেপে, গরম চায়ের পরের আওয়াজের মতো।" },
+      "say": { "en": "Quick reminder: {ar:حَاء}. From the middle of the throat, tight and breathy, like after hot tea.",
+               "bn": "বড় হা মনে আছে? গলার মাঝখান থেকে, একটু চেপে, গরম চায়ের পরের আওয়াজের মতো।" }
+    }
+  },
+
+  "waqf": {
+    "name": { "en": "Stopping", "bn": "থামা (ওয়াকফ)" },
+    "intro": [
+      {
+        "title": { "en": "Stopping at the end", "bn": "কীভাবে থামবে" },
+        "show": {
+          "en": "When you stop at the end of an ayah, drop the last vowel and just end on the letter.",
+          "bn": "আয়াতের শেষে থামার সময় শেষ হরকতটা ফেলে দাও। শেষ হরফে তখন জযম হয়ে যায়। একে বলে ওয়াকফ।"
+        }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: stopping", "bn": "আবার থামা" },
+      "show": { "en": "When you stop: drop the last vowel.", "bn": "থামলে: শেষ হরকত ফেলে দাও।" }
+    }
+  },
+
+  "madd_arid": {
+    "name": { "en": "A longer stretch before a stop", "bn": "থামার সময় লম্বা টান" },
+    "intro": [
+      {
+        "title": { "en": "A longer stretch before a stop", "bn": "থামার ঠিক আগে টান" },
+        "show": {
+          "en": "If a stretching letter comes right before the letter you stop on, you may hold it longer: 2, 4 or 6 counts.",
+          "bn": "যে হরফে থামছ, তার ঠিক আগে যদি টানের হরফ থাকে, তাহলে আরো লম্বা টানা যায়: ১, ২ বা ৩ আলিফ (২, ৪ বা ৬ হরকত)।"
+        }
+      },
+      {
+        "title": { "en": "Pick one length", "bn": "একটা বেছে নাও" },
+        "show": {
+          "en": "Choose one length and use it at the end of every ayah. 4 counts is a good one to start with.",
+          "bn": "একটা মাপ বেছে নাও, আর প্রতিটা আয়াতের শেষে একই মাপ রাখো। শুরুতে ২ আলিফ (৪ হরকত) ভালো।"
+        }
+      }
+    ],
+    "recap": {
+      "title": { "en": "Quick reminder: stretch before a stop", "bn": "থামার টান" },
+      "show": { "en": "Stretching letter right before the stop → 2, 4 or 6 counts. Keep it the same every time.",
+                "bn": "থামার আগে টানের হরফ → ১, ২ বা ৩ আলিফ। প্রতিবার একই রাখো।" }
+    }
+  }
+}

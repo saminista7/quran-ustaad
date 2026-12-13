@@ -1,0 +1,141 @@
+{
+  "_about": "Chalkboard lesson, one rule per lesson (style reference: Arabic101 'Road to Quran Mastery'). Each scene = what the narrator says + what is on the board. In 'say', Arabic is never left to the English voice: {ar:..} = Arabic voice, {w:..} = reciter. 'clip' = reciter plays after the narration. Scene type 'recite' = follow-along recitation with the rule highlighted (or hidden, for the learner to spot).",
+  "id": "01",
+  "surah": 1,
+  "title": "Lesson 1 · The natural stretch",
+  "rules": ["MADD_TABII", "LAFZ_JALALAH_LIGHT", "LAFZ_JALALAH_HEAVY"],
+  "scenes": [
+    {
+      "heading": "Lesson 1",
+      "say": "Welcome to lesson one. Today we learn the first skill of beautiful recitation: stretching a sound. In Arabic, it is called {ar:مَدّ}.",
+      "board": [
+        { "type": "big", "ar": "مَدّ", "caption": "madd = stretching a sound" }
+      ]
+    },
+    {
+      "heading": "Listen",
+      "say": "Listen to this word.",
+      "clip": ["1:4:1", "1:4:1"],
+      "board": [ { "type": "word", "w": "1:4:1" } ]
+    },
+    {
+      "heading": "Listen",
+      "say": "Did you hear it? The first sound was held a little longer. {ar:مَا}. Not {ar:مَ}. That is a stretch.",
+      "board": [
+        { "type": "word", "w": "1:4:1", "hl": [0, 1] },
+        { "type": "compare", "items": [ { "t": "maa-liki", "ok": true }, { "t": "ma-liki", "ok": false } ] }
+      ]
+    },
+    {
+      "heading": "The stretching letters",
+      "say": "Only three letters can stretch a sound. They are {ar:أَلِف}, {ar:وَاو}, and {ar:يَاء}.",
+      "board": [ { "type": "letters", "items": ["ا", "و", "ي"] } ]
+    },
+    {
+      "heading": "The stretching letters",
+      "say": "But they only stretch when the small mark before them matches. A small line on top, the 'a' mark, followed by this letter: {ar:بَا}. A small curl on top, the 'u' mark, followed by this letter: {ar:بُو}. And a small line underneath, the 'i' mark, followed by this letter: {ar:بِي}.",
+      "board": [
+        { "type": "pairs", "items": [
+          { "ar": "بَا", "label": "line on top + ا", "sound": "aa" },
+          { "ar": "بُو", "label": "curl on top + و", "sound": "oo" },
+          { "ar": "بِي", "label": "line underneath + ي", "sound": "ee" }
+        ] }
+      ]
+    },
+    {
+      "heading": "The rule",
+      "say": "So here is the rule. A matching mark, plus a stretching letter, means: hold the sound for two counts. One count is about the time it takes to fold one finger. So: fold, fold.",
+      "board": [
+        { "type": "formula", "parts": ["matching mark", "+", "ا  و  ي"], "result": "hold for 2 counts ☝️☝️" }
+      ]
+    },
+    {
+      "heading": "The rule",
+      "say": "And here is how to spot it. The stretching letter itself is empty. It carries no mark of its own.",
+      "board": [
+        { "type": "formula", "parts": ["matching mark", "+", "ا  و  ي"], "result": "hold for 2 counts ☝️☝️" },
+        { "type": "note", "text": "The stretching letter is empty: no mark on it." }
+      ]
+    },
+    {
+      "heading": "Example 1",
+      "say": "Let's see it in the recitation. Here, the 'a' mark is followed by an empty {ar:أَلِف}. So we hold it for two counts. Listen.",
+      "clip": ["1:5:1", "1:5:1"],
+      "board": [
+        { "type": "word", "w": "1:5:1", "hl": [1, 2], "under": "iy-yaa-ka" },
+        { "type": "note", "text": "line on top + ا → aa (2 counts)" }
+      ]
+    },
+    {
+      "heading": "Example 2",
+      "say": "Here, the 'i' mark is followed by an empty {ar:يَاء}. Two counts. Listen.",
+      "clip": ["1:7:2", "1:7:2"],
+      "board": [
+        { "type": "word", "w": "1:7:2", "hl": [2, 3], "under": "al-la-dhee-na" },
+        { "type": "note", "text": "line underneath + ي → ee (2 counts)" }
+      ]
+    },
+    {
+      "heading": "Example 3",
+      "say": "And here, the 'u' mark is followed by an empty {ar:وَاو}. Two counts. Listen.",
+      "clip": ["1:7:6", "1:7:6"],
+      "board": [
+        { "type": "word", "w": "1:7:6", "hl": [4, 5], "under": "al-magh-ḍoo-bi" },
+        { "type": "note", "text": "curl on top + و → oo (2 counts)" }
+      ]
+    },
+    {
+      "heading": "The tiny alif",
+      "say": "Sometimes the {ar:أَلِف} is written as a tiny standing line above the letter, like here. It works exactly the same. Two counts. Listen.",
+      "clip": ["1:4:1", "1:4:1"],
+      "board": [
+        { "type": "word", "w": "1:4:1", "hl": [0, 1], "under": "maa-li-ki" },
+        { "type": "note", "text": "tiny standing line = a small ا → still 2 counts" }
+      ]
+    },
+    {
+      "heading": "Careful",
+      "say": "Two mistakes to avoid. Don't cut the stretch short. And don't drag it out. Two counts, every time.",
+      "board": [
+        { "type": "compare", "items": [
+          { "t": "ma-liki  (too short)", "ok": false },
+          { "t": "maaaa-liki  (too long)", "ok": false },
+          { "t": "maa-liki  (2 counts)", "ok": true }
+        ] }
+      ]
+    },
+    {
+      "heading": "Summary",
+      "say": "Let's sum up. The stretching letters are {ar:أَلِف}, {ar:وَاو}, and {ar:يَاء}. When the mark before them matches, and they carry no mark themselves, hold the sound for two counts. This is called the natural {ar:مَدّ}.",
+      "board": [
+        { "type": "letters", "items": ["ا", "و", "ي"], "small": true },
+        { "type": "formula", "parts": ["matching mark", "+", "empty ا و ي"], "result": "hold for 2 counts ☝️☝️" },
+        { "type": "note", "text": "Its name: the natural madd (madd ṭabīʿī)" }
+      ]
+    },
+    {
+      "type": "recite",
+      "heading": "Recitation",
+      "ayahs": ["1:2", "1:3", "1:4", "1:5"],
+      "highlight": true,
+      "say": "Now, recitation time. Every natural stretch is highlighted. Follow along, and hold each one for two counts with the reciter. The longer stretches at the end of each verse are a different rule. That is the next lesson.",
+      "note": "Highlighted = natural stretch (2 counts). In the name of Allah the stretch isn't written in this script, but it's there."
+    },
+    {
+      "type": "recite",
+      "heading": "Your turn",
+      "ayahs": ["1:6", "1:7"],
+      "highlight": false,
+      "say": "Now it's your turn. Nothing is highlighted this time. Listen, and try to spot the natural stretches yourself. Then tap Show answers.",
+      "note": "Can you find them? There are 4."
+    },
+    {
+      "heading": "Well done",
+      "say": "Well done. Practise this every day, even for a little while. See you in lesson two.",
+      "board": [
+        { "type": "formula", "parts": ["matching mark", "+", "empty ا و ي"], "result": "hold for 2 counts ☝️☝️" },
+        { "type": "note", "text": "Practise a little every day." }
+      ]
+    }
+  ]
+}

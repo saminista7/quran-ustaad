@@ -1,0 +1,296 @@
+{
+  "_about": "Hand-written lesson for Ayah 1:1. hl = letters to highlight {word_id: [letter indexes]}. show = screen text, say = spoken text (default: title + show). In 'say', NEVER write Arabic sounds in English/Bangla letters. Use {w:1:1:2} for the reciter's real word, {w:1:1:1-1:1:2} for joined words, {ar:بِ} for the Arabic voice (syllables, letter names, examples). {concept, hl} = insert a concept lesson (full the first time, short reminder afterwards). No automatic replays: the learner taps 'Hear it' when they want to listen.",
+  "ayah": "1:1",
+  "title": { "en": "Ayah 1: Bismillah", "bn": "আয়াত ১: বিসমিল্লাহ" },
+
+  "intro": [
+    {
+      "title": { "en": "Ayah 1", "bn": "আয়াত ১" },
+      "show": { "en": "This is the first ayah. It means: 'In the name of Allah, the Most Merciful, the Most Kind.'\nIt has 4 words. Let's learn them one at a time.",
+                "bn": "এটা প্রথম আয়াত। এর অর্থ: 'পরম করুণাময়, অসীম দয়ালু আল্লাহর নামে।'\nএতে ৪টা শব্দ আছে। চলো একটা একটা করে শিখি।" },
+      "say": { "en": "This is the first ayah. It means: In the name of {ar:اللَّه}, the Most Merciful, the Most Kind. It has four words. Let's learn them one at a time.",
+               "bn": "এটা প্রথম আয়াত। এর অর্থ: পরম করুণাময়, অসীম দয়ালু {ar:اللَّه}-এর নামে। এতে চারটা শব্দ আছে। চলো একটা একটা করে শিখি।" },
+      "hl": { "1:1:1": [0, 1, 2], "1:1:2": [0, 1, 2, 3], "1:1:3": [0, 1, 2, 3, 4, 5, 6], "1:1:4": [0, 1, 2, 3, 4, 5] }
+    }
+  ],
+
+  "words": {
+    "1:1:1": [
+      {
+        "title": { "en": "Word 1: bismi", "bn": "শব্দ ১: বিস্‌মি" },
+        "show": { "en": "This word means 'In the name of'. It has 3 letters. Let's go through them one by one.",
+                  "bn": "এই শব্দের মানে 'নামে'। এতে ৩টা হরফ। চলো একটা একটা করে দেখি।" },
+        "say": { "en": "Word one: {w:1:1:1}. It means: in the name of. It has three letters. Let's go through them one by one.",
+                 "bn": "প্রথম শব্দ: {w:1:1:1}। এর মানে 'নামে'। এতে তিনটা হরফ। চলো একটা একটা করে দেখি।" },
+        "sound": { "en": "bis-mi", "bn": "বিস্‌-মি" },
+        "hl": { "1:1:1": [0, 1, 2] }
+      },
+      { "concept": "harakat", "hl": { "1:1:1": [0] } },
+      {
+        "title": { "en": "Letter 1: ب makes a 'b' sound", "bn": "প্রথম হরফ: ب (বা)" },
+        "show": { "en": "This letter is ب. It makes a 'b' sound.\nIt has a line underneath, so it says 'bi'.",
+                  "bn": "প্রথম হরফ ب (বা)। এর নিচে ছোট একটা দাগ, মানে যের। তাই 'ই' আওয়াজ।\nবা + ই = 'বি'" },
+        "say": { "en": "Letter one. This letter is {ar:بَاء}. It makes a b sound. It has a line underneath, so it says {ar:بِ}.",
+                 "bn": "প্রথম হরফ বা। এর নিচে ছোট একটা দাগ আছে, মানে যের। তাই 'ই' আওয়াজ হবে। বা আর যের মিলে হয় {ar:بِ}।" },
+        "sound": { "en": "b + i = bi", "bn": "ب + ই = বি" },
+        "hl": { "1:1:1": [0] }
+      },
+      { "concept": "sukun", "hl": { "1:1:1": [1] } },
+      {
+        "title": { "en": "Letter 2: س makes an 's' sound", "bn": "দ্বিতীয় হরফ: س (সীন)" },
+        "show": { "en": "This letter is س. It makes an 's' sound.\nIt has the little circle, so there's no vowel. It joins onto 'bi' to make 'bis'.",
+                  "bn": "দ্বিতীয় হরফ س (সীন), আর এতে জযম আছে। তাই কোনো হরকত নেই। এটা 'বি'-এর সাথে লেগে যায়।\nবি + স = 'বিস্‌'" },
+        "say": { "en": "Letter two. This letter is {ar:سِين}. It makes an s sound. It has the little circle, so there's no vowel. It joins onto {ar:بِ}, to make {ar:بِسْ}.",
+                 "bn": "দ্বিতীয় হরফ সীন, আর এতে জযম আছে। তাই কোনো হরকত নেই। এটা {ar:بِ}-এর সাথে লেগে যায়। দুটো মিলে হয় {ar:بِسْ}।" },
+        "sound": { "en": "bi + s = bis", "bn": "বি + স = বিস্‌" },
+        "hl": { "1:1:1": [1] }
+      },
+      {
+        "title": { "en": "Careful!", "bn": "সাবধান!" },
+        "show": { "en": "A very common mistake is to add a vowel here and say 'bi-sa-mi' or 'bi-si-mi'. There's no vowel on the س, so don't add one.",
+                  "bn": "এখানে অনেকে হরকত যোগ করে 'বি-সা-মি' বা 'বি-সি-মি' বলে ফেলে। সীনে কোনো হরকত নেই, তাই নিজে থেকে হরকত যোগ করবে না।" },
+        "say": { "en": "Careful! A very common mistake is to add a vowel here, and say {ar:بِسَمِ}, or {ar:بِسِمِ}. There's no vowel on the {ar:سِين}, so don't add one.",
+                 "bn": "সাবধান! এখানে অনেকে হরকত যোগ করে {ar:بِسَمِ} বা {ar:بِسِمِ} বলে ফেলে। সীনে কোনো হরকত নেই, তাই নিজে থেকে হরকত যোগ করবে না।" },
+        "sound": { "en": "✗ bi-sa-mi   ✓ bis-mi", "bn": "✗ বি-সা-মি   ✓ বিস্‌-মি" },
+        "hl": { "1:1:1": [1] }
+      },
+      {
+        "title": { "en": "Letter 3: م makes an 'm' sound", "bn": "শেষ হরফ: م (মীম)" },
+        "show": { "en": "This letter is م. It makes an 'm' sound.\nIt has a line underneath, so it says 'mi'.",
+                  "bn": "শেষ হরফ م (মীম)। এর নিচে দাগ: যের, তাই 'ই'।\nম + ই = 'মি'" },
+        "say": { "en": "Letter three. This letter is {ar:مِيم}. It makes an m sound. It has a line underneath, so it says {ar:مِ}.",
+                 "bn": "শেষ হরফ মীম। এর নিচে দাগ আছে, মানে যের। তাই বলব {ar:مِ}।" },
+        "sound": { "en": "m + i = mi", "bn": "م + ই = মি" },
+        "hl": { "1:1:1": [2] }
+      },
+      {
+        "title": { "en": "Your turn", "bn": "এবার তুমি বলো" },
+        "show": { "en": "Put the three pieces together: bis-mi. Say it out loud.\nTap 🔊 Hear it to check yourself against the reciter.",
+                  "bn": "তিনটা টুকরো মিলিয়ে: বিস্‌-মি। জোরে বলো।\nক্বারীর সাথে মিলিয়ে নিতে 🔊 শোনো চাপ দাও।" },
+        "say": { "en": "Your turn. Put the three pieces together, and say it out loud. Then tap Hear it, to check yourself against the reciter.",
+                 "bn": "এবার তুমি বলো। তিনটা টুকরো মিলিয়ে জোরে বলো। তারপর শোনো বোতামে চাপ দিয়ে ক্বারীর সাথে মিলিয়ে নাও।" },
+        "sound": { "en": "bis-mi", "bn": "বিস্‌-মি" },
+        "hl": { "1:1:1": [0, 1, 2] }
+      }
+    ],
+
+    "1:1:2": [
+      {
+        "title": { "en": "Word 2: the name of Allah", "bn": "শব্দ ২: আল্লাহ" },
+        "show": { "en": "This word is the name of Allah. It comes straight after 'bismi', so the two words are joined: 'bis-mil-laa-hi'.",
+                  "bn": "এই শব্দ হলো আল্লাহর নাম। এটা 'বিস্‌মি'-এর ঠিক পরে আসে, তাই দুই শব্দ মিলিয়ে পড়ি: 'বিস্‌-মিল্‌-লা-হি'।" },
+        "say": { "en": "Word two is the name of {ar:اللَّه}. It comes straight after {w:1:1:1}, so the two words are joined together, like this: {w:1:1:1-1:1:2}.",
+                 "bn": "দ্বিতীয় শব্দ হলো {ar:اللَّه}-এর নাম। এটা প্রথম শব্দের ঠিক পরে আসে, তাই দুই শব্দ মিলিয়ে পড়ি, এভাবে: {w:1:1:1-1:1:2}।" },
+        "sound": { "en": "(bis)mil-laa-hi", "bn": "(বিস্‌)মিল্‌-লা-হি" },
+        "hl": { "1:1:2": [0, 1, 2, 3] }
+      },
+      { "concept": "hamzat_wasl", "hl": { "1:1:2": [0] } },
+      {
+        "title": { "en": "Here the alif is silent", "bn": "এখানে আলিফ চুপ" },
+        "show": { "en": "We're reading straight on from 'bismi', so skip this alif. Go from 'mi' straight to the 'l'.",
+                  "bn": "আমরা 'বিস্‌মি' থেকে টানা পড়ে আসছি, তাই এই আলিফ চুপ। 'মি' থেকে সোজা লামে চলে যাও।" },
+        "say": { "en": "Here the alif is silent. We're reading straight on from {w:1:1:1}, so skip this alif. Go from {ar:مِ} straight to the l.",
+                 "bn": "এখানে আলিফ চুপ। আমরা প্রথম শব্দ থেকে টানা পড়ে আসছি, তাই এর উপর দিয়ে লাফিয়ে যাও। {ar:مِ} থেকে সোজা লামে।" },
+        "sound": { "en": "bismi + llaahi", "bn": "বিস্‌মি + ল্লাহি" },
+        "hl": { "1:1:2": [0] }
+      },
+      { "concept": "shadda", "hl": { "1:1:2": [2] } },
+      {
+        "title": { "en": "Two l's make one strong 'll'", "bn": "দুই লাম মিলে এক জোরালো লাম" },
+        "show": { "en": "There are two ل letters here. The first has no mark. The second has the little 'w'. Together they make one doubled 'll': 'mil-laa'.",
+                  "bn": "এখানে দুইটা ل আছে। প্রথমটায় কোনো চিহ্ন নেই। দ্বিতীয়টায় তাশদীদ। দুটো মিলে একটা দ্বিগুণ লাম হয়: 'মিল্‌-লা'।" },
+        "say": { "en": "Two l's make one strong l. There are two {ar:لَام} letters here. The first has no mark. The second has the little w. Together they make one doubled l: {ar:مِلْلَا}.",
+                 "bn": "দুই লাম মিলে এক জোরালো লাম। এখানে দুইটা লাম আছে। প্রথমটায় কোনো চিহ্ন নেই, দ্বিতীয়টায় তাশদীদ। দুটো মিলে একটা দ্বিগুণ লাম হয়: {ar:مِلْلَا}।" },
+        "sound": { "en": "mil-laa", "bn": "মিল্‌-লা" },
+        "hl": { "1:1:2": [1, 2] }
+      },
+      { "concept": "counting", "hl": { "1:1:2": [2] } },
+      {
+        "title": { "en": "Stretch 'laa' for 2 counts", "bn": "'লা' টানো" },
+        "show": { "en": "After the 'll' the sound is stretched: 'laa', for 2 counts.\nSome Qurans (like the ones used in Bangladesh) print a mini alif here. This one doesn't show it, but you still stretch.",
+                  "bn": "এই লামের পরে আওয়াজ টানতে হয়: 'লা', ১ আলিফ (২ হরকত)। আমাদের দেশের কুরআনে এখানে খাড়া যবর লেখা থাকে। এখানে লেখা নেই, তবুও টানব।" },
+        "say": { "en": "Stretch it for two counts. After the l, the sound is stretched: {ar:لَا}, for two counts. Some Qurans, like the ones used in Bangladesh, print a mini alif here. This one doesn't show it, but you still stretch.",
+                 "bn": "লা টানো। এই লামের পরে আওয়াজ টানতে হয়: {ar:لَا}, এক আলিফ, মানে দুই হরকত। আমাদের দেশের কুরআনে এখানে খাড়া যবর লেখা থাকে। এখানে লেখা নেই, তবুও টানব।" },
+        "sound": { "en": "laa  ☝️☝️", "bn": "লা  ☝️☝️" },
+        "hl": { "1:1:2": [2] }
+      },
+      { "concept": "heavy_light", "hl": { "1:1:2": [2] } },
+      { "concept": "allah_lam", "hl": { "1:1:2": [2] } },
+      {
+        "title": { "en": "Here the 'll' is light", "bn": "এখানে লাম বারিক" },
+        "show": { "en": "What comes right before the 'll'? The 'mi' of 'bismi', which is an 'i' sound. So here the 'll' is light and thin. Don't make it deep.",
+                  "bn": "লামের ঠিক আগে কী আছে? 'বিস্‌মি'-এর 'মি'। এটা 'ই' আওয়াজ (যের)। তাই এখানে লাম বারিক, চিকন। মোটা করে বলবে না।" },
+        "say": { "en": "Here the l is light. What comes right before it? The {ar:مِ} of {w:1:1:1}, which is an 'i' sound. So here the l is light and thin. Don't make it deep.",
+                 "bn": "এখানে লাম বারিক। লামের ঠিক আগে কী আছে? প্রথম শব্দের {ar:مِ}। এটা ই আওয়াজ, মানে যের। তাই এখানে লাম বারিক, চিকন। মোটা করে বলবে না।" },
+        "sound": { "en": "bismil-laahi (thin 'll')", "bn": "বিস্‌মিল্‌-লাহি (চিকন)" },
+        "hl": { "1:1:2": [2] }
+      },
+      {
+        "title": { "en": "Last letter: ه, a soft 'h'", "bn": "শেষ হরফ: ه (ছোট হা)" },
+        "show": { "en": "This letter is ه, the soft 'h'. It has a line underneath, so it says 'hi'.",
+                  "bn": "শেষ হরফ ه (ছোট হা), এতে যের: 'হি'। নরম, বাতাসওয়ালা 'হ'।" },
+        "say": { "en": "The last letter is {ar:هَاء}, the soft h. It has a line underneath, so it says {ar:هِ}.",
+                 "bn": "শেষ হরফ ছোট হা, এতে যের। তাই বলব {ar:هِ}। নরম, বাতাসওয়ালা হ।" },
+        "sound": { "en": "h + i = hi", "bn": "ه + ই = হি" },
+        "hl": { "1:1:2": [3] }
+      },
+      {
+        "title": { "en": "Your turn", "bn": "এবার তুমি বলো" },
+        "show": { "en": "Both words together: bis-mil-laa-hi. Say it out loud.\nTap 🔊 Hear it to check yourself against the reciter.",
+                  "bn": "দুই শব্দ একসাথে: বিস্‌-মিল্‌-লা-হি। জোরে বলো।\nক্বারীর সাথে মিলিয়ে নিতে 🔊 শোনো চাপ দাও।" },
+        "say": { "en": "Your turn. Say both words together, out loud. Then tap Hear it, to check yourself against the reciter.",
+                 "bn": "এবার তুমি বলো। দুই শব্দ একসাথে জোরে বলো। তারপর শোনো বোতামে চাপ দিয়ে মিলিয়ে নাও।" },
+        "sound": { "en": "bis-mil-laa-hi", "bn": "বিস্‌-মিল্‌-লা-হি" },
+        "hl": { "1:1:1": [0, 1, 2], "1:1:2": [0, 1, 2, 3] }
+      }
+    ],
+
+    "1:1:3": [
+      {
+        "title": { "en": "Word 3: ar-Raḥmaan", "bn": "শব্দ ৩: আর-রাহমান" },
+        "show": { "en": "This word means 'the Most Merciful'. It joins straight on from the word before.",
+                  "bn": "এই শব্দের মানে 'পরম করুণাময়'। এটা আগের শব্দের সাথে মিলিয়ে পড়া হয়।" },
+        "say": { "en": "Word three: {w:1:1:3}. It means: the Most Merciful. It joins straight on from the word before.",
+                 "bn": "তৃতীয় শব্দ: {w:1:1:3}। এর মানে 'পরম করুণাময়'। এটা আগের শব্দের সাথে মিলিয়ে পড়া হয়।" },
+        "sound": { "en": "ar-raḥ-maa-ni", "bn": "আর-রাহ্‌-মা-নি" },
+        "hl": { "1:1:3": [0, 1, 2, 3, 4, 5, 6] }
+      },
+      { "concept": "hamzat_wasl", "hl": { "1:1:3": [0] } },
+      { "concept": "lam_shamsiyyah", "hl": { "1:1:3": [1, 2] } },
+      {
+        "title": { "en": "Silent 'l', double 'r'", "bn": "লাম বাদ, রা দুইবার" },
+        "show": { "en": "Here the ل has no mark, and the ر after it has the little 'w'. So skip the 'l' and say the 'r' twice.\nFrom 'hi' we go straight into 'hir-ra'.",
+                  "bn": "দেখো: ل-এ কোনো চিহ্ন নেই, আর পরের ر-এ তাশদীদ। তাই লাম বাদ, রা দুইবার।\n'হি' থেকে সোজা 'হির্‌-রা'।" },
+        "say": { "en": "Silent l, double r. Here the {ar:لَام} has no mark, and the {ar:رَاء} after it has the little w. So skip the l, and say the r twice. From {ar:هِ}, we go straight into {ar:هِرْرَ}.",
+                 "bn": "লাম বাদ, রা দুইবার। লামে কোনো চিহ্ন নেই, আর পরের রা-তে তাশদীদ। তাই লাম পড়ব না, রা দুইবার বলব। {ar:هِ} থেকে সোজা {ar:هِرْرَ}।" },
+        "sound": { "en": "…laa-hir-raḥ…", "bn": "…লা-হির্‌-রাহ্‌…" },
+        "hl": { "1:1:3": [1, 2] }
+      },
+      {
+        "title": { "en": "A heavy 'r'", "bn": "এই রা পুর" },
+        "show": { "en": "This ر has a line on top ('a'). An 'r' with 'a' is heavy: fill your mouth and say a deep 'ra'.",
+                  "bn": "এই ر-এ যবর (উপরে দাগ)। যবরওয়ালা রা পুর হয়: মুখ ভরে বলো, 'রা' গভীর শোনাবে।" },
+        "say": { "en": "A heavy r. This {ar:رَاء} has a line on top, an 'a' sound. An r with 'a' is heavy. Fill your mouth and say a deep {ar:رَ}.",
+                 "bn": "এই রা পুর। এতে যবর আছে, উপরে দাগ। যবরওয়ালা রা পুর হয়। মুখ ভরে বলো: {ar:رَ}।" },
+        "sound": { "en": "ra (deep)", "bn": "রা (মোটা)" },
+        "hl": { "1:1:3": [2] }
+      },
+      { "concept": "letter_haa", "hl": { "1:1:3": [3] } },
+      {
+        "title": { "en": "ح with a little circle", "bn": "জযমওয়ালা ح" },
+        "show": { "en": "Here ح has the little circle, so there's no vowel. It joins onto 'ra' to make 'raḥ'.\nUse the breathy hot-tea 'ḥ', not a soft 'h'.",
+                  "bn": "এখানে ح-এ জযম, তাই কোনো হরকত নেই, 'রা'-এর সাথে লেগে যায়: 'রাহ্‌'।\nগলা চেপে, বাতাস দিয়ে। নরম বাংলা 'হ' দিয়ে না।" },
+        "say": { "en": "{ar:حَاء} with a little circle. Here it has the little circle, so there's no vowel. It joins onto {ar:رَ}, to make {ar:رَحْ}. Use the breathy hot-tea h, not a soft h.",
+                 "bn": "জযমওয়ালা বড় হা। এখানে বড় হা-তে জযম, তাই কোনো হরকত নেই। এটা {ar:رَ}-এর সাথে লেগে যায়: {ar:رَحْ}। গলা চেপে, বাতাস দিয়ে বলো। নরম হ না।" },
+        "sound": { "en": "ra + ḥ = raḥ ☕", "bn": "রা + হ্‌ = রাহ্‌ ☕" },
+        "hl": { "1:1:3": [3] }
+      },
+      { "concept": "madd_letters", "hl": { "1:1:3": [4, 5] } },
+      {
+        "title": { "en": "Stretch 'maa'", "bn": "'মা' টানো" },
+        "show": { "en": "م has a line on top, so it says 'ma'. Right after it comes the mini alif, so stretch it: 'maa', for 2 counts.",
+                  "bn": "م-এ যবর, আর তার পরে খাড়া যবর (ছোট আলিফ)। তাই টানব: 'মা', ১ আলিফ (২ হরকত)।" },
+        "say": { "en": "Stretch it. {ar:مِيم} has a line on top, so it says {ar:مَ}. Right after it comes the mini alif, so stretch it: {ar:مَا}, for two counts.",
+                 "bn": "মা টানো। মীমে যবর, আর তার পরে খাড়া যবর। তাই টানব: {ar:مَا}, এক আলিফ, মানে দুই হরকত।" },
+        "sound": { "en": "ma → maa  ☝️☝️", "bn": "মা  ☝️☝️" },
+        "hl": { "1:1:3": [4, 5] }
+      },
+      {
+        "title": { "en": "Last letter: ن makes an 'n' sound", "bn": "শেষ হরফ: ن (নূন)" },
+        "show": { "en": "This letter is ن. It makes an 'n' sound. It has a line underneath, so it says 'ni'.",
+                  "bn": "শেষ হরফ ن (নূন), এতে যের: 'নি'।" },
+        "say": { "en": "The last letter is {ar:نُون}. It makes an n sound. It has a line underneath, so it says {ar:نِ}.",
+                 "bn": "শেষ হরফ নূন, এতে যের। তাই বলব {ar:نِ}।" },
+        "sound": { "en": "n + i = ni", "bn": "ن + ই = নি" },
+        "hl": { "1:1:3": [6] }
+      },
+      {
+        "title": { "en": "Your turn", "bn": "এবার তুমি বলো" },
+        "show": { "en": "Everything so far: bis-mil-laa-hir-raḥ-maa-ni. Say it out loud.\nTap 🔊 Hear it to check yourself against the reciter.",
+                  "bn": "এ পর্যন্ত সব: বিস্‌-মিল্‌-লা-হির্‌-রাহ্‌-মা-নি। জোরে বলো।\nক্বারীর সাথে মিলিয়ে নিতে 🔊 শোনো চাপ দাও।" },
+        "say": { "en": "Your turn. Say everything so far, out loud. Then tap Hear it, to check yourself against the reciter.",
+                 "bn": "এবার তুমি বলো। এ পর্যন্ত যা শিখলে, সব জোরে বলো। তারপর শোনো বোতামে চাপ দিয়ে মিলিয়ে নাও।" },
+        "sound": { "en": "bis-mil-laa-hir-raḥ-maa-ni", "bn": "বিস্‌-মিল্‌-লা-হির্‌-রাহ্‌-মা-নি" },
+        "hl": { "1:1:1": [0, 1, 2], "1:1:2": [0, 1, 2, 3], "1:1:3": [0, 1, 2, 3, 4, 5, 6] }
+      }
+    ],
+
+    "1:1:4": [
+      {
+        "title": { "en": "Word 4: ar-Raḥeem", "bn": "শব্দ ৪: আর-রাহীম" },
+        "show": { "en": "This word means 'the Most Kind'. It's the last word of the ayah, so we stop after it.",
+                  "bn": "এই শব্দের মানে 'অসীম দয়ালু'। এটা আয়াতের শেষ শব্দ, তাই এর পরে আমরা থামব।" },
+        "say": { "en": "Word four: {w:1:1:4}. It means: the Most Kind. It's the last word of the ayah, so we stop after it.",
+                 "bn": "চতুর্থ শব্দ: {w:1:1:4}। এর মানে 'অসীম দয়ালু'। এটা আয়াতের শেষ শব্দ, তাই এর পরে আমরা থামব।" },
+        "sound": { "en": "ar-ra-ḥeem", "bn": "আর-রা-হীম" },
+        "hl": { "1:1:4": [0, 1, 2, 3, 4, 5] }
+      },
+      {
+        "title": { "en": "Same start as word 3", "bn": "শুরুটা আগের মতোই" },
+        "show": { "en": "Good news: this word starts exactly like the last one. The joining alif is silent, the 'l' is silent, and the 'r' is doubled and heavy.\nFrom 'ni' we go straight into 'nir-ra'.",
+                  "bn": "সুখবর: এই শব্দের শুরুটা ঠিক আগের শব্দের মতো। ٱ চুপ, ل চুপ, আর ر দুইবার, পুর করে।\n'নি' থেকে চলে যাব 'নির্‌-রা'-তে।" },
+        "say": { "en": "Same start as word three. Good news: this word starts exactly like the last one. The joining alif is silent, the l is silent, and the r is doubled and heavy. From {ar:نِ}, we go straight into {ar:نِرْرَ}.",
+                 "bn": "শুরুটা আগের মতোই। সুখবর: এই শব্দের শুরুটা ঠিক আগের শব্দের মতো। হামযাতুল ওয়াসল চুপ, লাম চুপ, আর রা দুইবার, পুর করে। {ar:نِ} থেকে চলে যাব {ar:نِرْرَ}-তে।" },
+        "sound": { "en": "…maa-nir-ra…", "bn": "…মা-নির্‌-রা…" },
+        "hl": { "1:1:4": [0, 1, 2] }
+      },
+      {
+        "title": { "en": "ح again, with 'i'", "bn": "যেরওয়ালা ح" },
+        "show": { "en": "Here's ح again, the breathy hot-tea 'ḥ'. This time it has a line underneath, so it says 'ḥi'.",
+                  "bn": "এবার ح-এ যের: 'হি'। এটাও সেই গরম চায়ের ح, গলার মাঝখান থেকে।" },
+        "say": { "en": "Here's {ar:حَاء} again, the breathy hot-tea h. This time it has a line underneath, so it says {ar:حِ}.",
+                 "bn": "যেরওয়ালা বড় হা। এবার বড় হা-তে যের, তাই বলব {ar:حِ}। এটাও সেই গরম চায়ের হা, গলার মাঝখান থেকে।" },
+        "sound": { "en": "ḥ + i = ḥi ☕", "bn": "হ + ই = হি ☕" },
+        "hl": { "1:1:4": [3] }
+      },
+      {
+        "title": { "en": "A stretching letter", "bn": "টানের হরফ: ي" },
+        "show": { "en": "Next comes ي with no mark, right after an 'i' sound. That's a stretching letter, so 'ḥi' becomes a long 'ḥee'.",
+                  "bn": "যেরের পরে চিহ্ন ছাড়া ي (ইয়া)। এটা টানের হরফ, তাই 'হি' হয়ে যায় 'হী'।" },
+        "say": { "en": "A stretching letter. Next comes {ar:يَاء} with no mark, right after an 'i' sound. That's a stretching letter, so {ar:حِ} becomes a long {ar:حِي}.",
+                 "bn": "টানের হরফ। যেরের পরে চিহ্ন ছাড়া ইয়া। এটা টানের হরফ, তাই {ar:حِ} হয়ে যায় {ar:حِي}।" },
+        "sound": { "en": "ḥi → ḥee", "bn": "হি → হী" },
+        "hl": { "1:1:4": [4] }
+      },
+      { "concept": "waqf", "hl": { "1:1:4": [5] } },
+      {
+        "title": { "en": "We stop here", "bn": "এখানে আমরা থামব" },
+        "show": { "en": "This is the end of the ayah. The last letter م has a line underneath, but because we stop, we drop it.\nSay 'ar-raḥeem', not 'ar-raḥeemi'.",
+                  "bn": "এটা আয়াতের শেষ। থামলে م-এর যের পড়ে যায়।\nবলব 'আর-রাহীম', 'আর-রাহীমি' না।" },
+        "say": { "en": "We stop here. This is the end of the ayah. The last letter, {ar:مِيم}, has a line underneath, but because we stop, we drop it. Say {ar:الرَّحِيمْ}, not {ar:الرَّحِيمِ}.",
+                 "bn": "এখানে আমরা থামব। এটা আয়াতের শেষ। থামলে মীমের যের পড়ে যায়। বলব {ar:الرَّحِيمْ}, {ar:الرَّحِيمِ} না।" },
+        "sound": { "en": "✗ ar-raḥeemi   ✓ ar-raḥeem", "bn": "✗ আর-রাহীমি   ✓ আর-রাহীম" },
+        "hl": { "1:1:4": [5] }
+      },
+      { "concept": "madd_arid", "hl": { "1:1:4": [4, 5] } },
+      {
+        "title": { "en": "Hold the 'ee' longer", "bn": "'ঈ' ধরে রাখো" },
+        "show": { "en": "The long 'ee' comes right before the letter we stop on, so you can hold it longer. 4 counts is a good start: 'ar-ra-ḥeeeem'.",
+                  "bn": "থামার ঠিক আগের ي তাই ১, ২ বা ৩ আলিফ ধরে রাখা যায়। শুরুতে ২ আলিফ ভালো: 'আর-রা-হীঈঈম'।" },
+        "say": { "en": "Hold the ee longer. The long ee comes right before the letter we stop on, so you can hold it longer. Four counts is a good start.",
+                 "bn": "ঈ ধরে রাখো। থামার ঠিক আগের ইয়া এক, দুই বা তিন আলিফ ধরে রাখা যায়। শুরুতে দুই আলিফ ভালো।" },
+        "sound": { "en": "ar-ra-ḥeeeem  ☝️☝️☝️☝️", "bn": "আর-রা-হীঈঈম  ☝️☝️☝️☝️" },
+        "hl": { "1:1:4": [4, 5] }
+      }
+    ]
+  },
+
+  "outro": [
+    {
+      "title": { "en": "The whole ayah", "bn": "পুরো আয়াত" },
+      "show": { "en": "Well done! Now say the whole ayah, all joined together: bis-mil-laa-hir-raḥ-maa-nir-ra-ḥeem.\nThen tap 🔊 Hear it to compare with the reciter.",
+                "bn": "শাবাশ! এবার পুরো আয়াতটা মিলিয়ে বলো: বিস্‌-মিল্‌-লা-হির্‌-রাহ্‌-মা-নির্‌-রা-হীম।\nতারপর 🔊 শোনো চাপ দিয়ে ক্বারীর সাথে মিলিয়ে নাও।" },
+      "say": { "en": "Well done! Now say the whole ayah, all joined together. Then tap Hear it, to compare with the reciter.",
+               "bn": "শাবাশ! এবার পুরো আয়াতটা মিলিয়ে বলো। তারপর শোনো বোতামে চাপ দিয়ে ক্বারীর সাথে মিলিয়ে নাও।" },
+      "sound": { "en": "bis-mil-laa-hir-raḥ-maa-nir-ra-ḥeem", "bn": "বিস্‌-মিল্‌-লা-হির্‌-রাহ্‌-মা-নির্‌-রা-হীম" },
+      "hl": { "1:1:1": [0, 1, 2], "1:1:2": [0, 1, 2, 3], "1:1:3": [0, 1, 2, 3, 4, 5, 6], "1:1:4": [0, 1, 2, 3, 4, 5] }
+    },
+    {
+      "title": { "en": "MashaAllah! 🌟", "bn": "মাশাআল্লাহ! 🌟" },
+      "show": { "en": "You've learned Ayah 1. Tap any word in ✋ mode to go over it again.",
+                "bn": "তুমি আয়াত ১ শিখে ফেলেছ। আবার দেখতে ✋ মোডে যেকোনো শব্দে চাপ দাও।" },
+      "say": { "en": "{ar:مَا شَاءَ اللَّه}! You've learned ayah one. Tap any word to go over it again.",
+               "bn": "{ar:مَا شَاءَ اللَّه}! তুমি আয়াত এক শিখে ফেলেছ। আবার দেখতে যেকোনো শব্দে চাপ দাও।" }
+    }
+  ]
+}

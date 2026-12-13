@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quran Ustaad</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+  <header class="top">
+    <div class="title">
+      <h1>Quran Ustaad</h1>
+      <p class="sub" id="sub">Loading…</p>
+    </div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Language">
+        <button data-lang="en" class="on">EN</button>
+        <button data-lang="bn">বাং</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="modebar">
+      <div class="seg big" role="group" aria-label="Mode">
+        <button data-mode="recite" class="on" data-t="m_recite">▶ Recite</button>
+        <button data-mode="explain" data-t="m_explain">✋ Stuck? Explain</button>
+      </div>
+      <button id="playAll" class="btn" disabled data-t="play_all">Play surah</button>
+    </div>
+    <button id="learnBtn" class="btn learn" data-t="learn" hidden>📘 Learn Ayah 1 step by step</button>
+    <p class="hint"><span id="hint"></span> <button id="resetLearned" class="link" data-t="reset"></button></p>
+    <section id="mushaf" class="mushaf" dir="rtl" lang="ar" aria-label="Surah Al-Fatiha"></section>
+  </main>
+
+  <!-- Recite panel -->
+  <footer id="recitePanel" class="panel">
+    <div class="panel-word" id="pWord" lang="ar" dir="rtl"></div>
+    <div class="panel-meta">
+      <div id="pTranslit" class="translit"></div>
+      <div id="pMeaning" class="meaning"></div>
+    </div>
+    <button id="replay" class="btn ghost" disabled>↻</button>
+  </footer>
+
+  <!-- Explain panel -->
+  <footer id="explainPanel" class="panel explain" hidden>
+    <div class="ex-head">
+      <span id="exStep" class="step"></span>
+      <span id="exLen" class="chip" hidden></span>
+      <span class="speak-ind" aria-hidden="true">🔊</span>
+      <button id="exAuto" class="toggle on" aria-pressed="true">Auto ▶▶</button>
+      <button id="exClose" class="icon" aria-label="Close">✕</button>
+    </div>
+    <h2 id="exTitle"></h2>
+    <div id="exBoard" class="xboard" hidden></div>
+    <p id="exBody"></p>
+    <div id="exSound" class="sound" hidden></div>
+    <button id="exBasics" class="link" data-t="basics" hidden></button>
+    <div class="ex-ctrl">
+      <button id="exPrev" class="btn ghost">◀</button>
+      <button id="exAgain" class="btn ghost">↻ <span data-t="again"></span></button>
+      <button id="exHear" class="btn ghost">🔊 <span data-t="hear"></span></button>
+      <button id="exNext" class="btn">▶</button>
+    </div>
+  </footer>
+
+  <script src="app.js?v=4"></script>
+</body>
+</html>

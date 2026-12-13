@@ -1,0 +1,565 @@
+{
+  "_about": "Chalkboard lesson, one rule per lesson (style reference: Arabic101 'Road to Quran Mastery'). Each scene = what the narrator says + what is on the board. In 'say', Arabic is never left to the English voice: {ar:..} = Arabic voice, {w:..} = reciter. 'clip' = reciter plays after the narration. Scene type 'recite' = follow-along recitation with the rule highlighted (or hidden, for the learner to spot).",
+  "id": "01",
+  "surah": 1,
+  "title": "Lesson 1 · The natural stretch",
+  "rules": [
+    "MADD_TABII",
+    "LAFZ_JALALAH_LIGHT",
+    "LAFZ_JALALAH_HEAVY"
+  ],
+  "scenes": [
+    {
+      "heading": "Lesson 1",
+      "say": "Welcome to lesson one. Today we learn the first skill of beautiful recitation: stretching a sound. In Arabic, it is called {ar:مَدّ}.",
+      "board": [
+        {
+          "type": "big",
+          "ar": "مَدّ",
+          "caption": "madd = stretching a sound"
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "Welcome to lesson one. Today we learn the first skill of beautiful recitation: stretching a sound. In Arabic, it is called",
+            "audio": "audio/tts/en/057ea748c2ab3bcb.mp3"
+          },
+          {
+            "ar": "مَدّ",
+            "audio": "audio/tts/ar/aae5aafb671ca8c4.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Listen",
+      "say": "Listen to this word.",
+      "clip": [
+        "1:4:1",
+        "1:4:1"
+      ],
+      "board": [
+        {
+          "type": "word",
+          "w": "1:4:1"
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "Listen to this word.",
+            "audio": "audio/tts/en/ea8fa72524ceed3f.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Listen",
+      "say": "Did you hear it? The first sound was held a little longer. {ar:مَا}. Not {ar:مَ}. That is a stretch.",
+      "board": [
+        {
+          "type": "word",
+          "w": "1:4:1",
+          "hl": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "t": "maa-liki",
+              "ok": true
+            },
+            {
+              "t": "ma-liki",
+              "ok": false
+            }
+          ]
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "Did you hear it? The first sound was held a little longer.",
+            "audio": "audio/tts/en/cf9e059e54b4a25d.mp3"
+          },
+          {
+            "ar": "مَا",
+            "audio": "audio/tts/ar/adbe7bc89c3e92ce.mp3"
+          },
+          {
+            "say": "Not",
+            "audio": "audio/tts/en/cb6c03edc17a3178.mp3"
+          },
+          {
+            "ar": "مَ",
+            "audio": "audio/tts/ar/a707e318d366e98b.mp3"
+          },
+          {
+            "say": "That is a stretch.",
+            "audio": "audio/tts/en/cec8e41a22bc5b29.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "The stretching letters",
+      "say": "Only three letters can stretch a sound. They are {ar:أَلِف}, {ar:وَاو}, and {ar:يَاء}.",
+      "board": [
+        {
+          "type": "letters",
+          "items": [
+            "ا",
+            "و",
+            "ي"
+          ]
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "Only three letters can stretch a sound. They are",
+            "audio": "audio/tts/en/3bc82c8c336c7f90.mp3"
+          },
+          {
+            "ar": "أَلِف",
+            "audio": "audio/tts/ar/ecdd6a9d9e1fd4df.mp3"
+          },
+          {
+            "ar": "وَاو",
+            "audio": "audio/tts/ar/bc26b60c3a707bf6.mp3"
+          },
+          {
+            "say": "and",
+            "audio": "audio/tts/en/07100d1edbd279d6.mp3"
+          },
+          {
+            "ar": "يَاء",
+            "audio": "audio/tts/ar/e7b73954d894e302.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "The stretching letters",
+      "say": "But they only stretch when the small mark before them matches. A small line on top, the 'a' mark, followed by this letter: {ar:بَا}. A small curl on top, the 'u' mark, followed by this letter: {ar:بُو}. And a small line underneath, the 'i' mark, followed by this letter: {ar:بِي}.",
+      "board": [
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "ar": "بَا",
+              "label": "line on top + ا",
+              "sound": "aa"
+            },
+            {
+              "ar": "بُو",
+              "label": "curl on top + و",
+              "sound": "oo"
+            },
+            {
+              "ar": "بِي",
+              "label": "line underneath + ي",
+              "sound": "ee"
+            }
+          ]
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "But they only stretch when the small mark before them matches. A small line on top, the 'a' mark, followed by this letter:",
+            "audio": "audio/tts/en/c7999afb23be561f.mp3"
+          },
+          {
+            "ar": "بَا",
+            "audio": "audio/tts/ar/f70d3fccb07bd748.mp3"
+          },
+          {
+            "say": "A small curl on top, the 'u' mark, followed by this letter:",
+            "audio": "audio/tts/en/38daa59bac341b01.mp3"
+          },
+          {
+            "ar": "بُو",
+            "audio": "audio/tts/ar/c988854f7b1c7242.mp3"
+          },
+          {
+            "say": "And a small line underneath, the 'i' mark, followed by this letter:",
+            "audio": "audio/tts/en/c80cbf3b065705d5.mp3"
+          },
+          {
+            "ar": "بِي",
+            "audio": "audio/tts/ar/96aeac51de043dd2.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "The rule",
+      "say": "So here is the rule. A matching mark, plus a stretching letter, means: hold the sound for two counts. One count is about the time it takes to fold one finger. So: fold, fold.",
+      "board": [
+        {
+          "type": "formula",
+          "parts": [
+            "matching mark",
+            "+",
+            "ا  و  ي"
+          ],
+          "result": "hold for 2 counts ☝️☝️"
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "So here is the rule. A matching mark, plus a stretching letter, means: hold the sound for two counts. One count is about the time it takes to fold one finger. So: fold, fold.",
+            "audio": "audio/tts/en/528f578177af3725.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "The rule",
+      "say": "And here is how to spot it. The stretching letter itself is empty. It carries no mark of its own.",
+      "board": [
+        {
+          "type": "formula",
+          "parts": [
+            "matching mark",
+            "+",
+            "ا  و  ي"
+          ],
+          "result": "hold for 2 counts ☝️☝️"
+        },
+        {
+          "type": "note",
+          "text": "The stretching letter is empty: no mark on it."
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "And here is how to spot it. The stretching letter itself is empty. It carries no mark of its own.",
+            "audio": "audio/tts/en/9df7783c2912e9eb.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 1",
+      "say": "Let's see it in the recitation. Here, the 'a' mark is followed by an empty {ar:أَلِف}. So we hold it for two counts. Listen.",
+      "clip": [
+        "1:5:1",
+        "1:5:1"
+      ],
+      "board": [
+        {
+          "type": "word",
+          "w": "1:5:1",
+          "hl": [
+            1,
+            2
+          ],
+          "under": "iy-yaa-ka"
+        },
+        {
+          "type": "note",
+          "text": "line on top + ا → aa (2 counts)"
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "Let's see it in the recitation. Here, the 'a' mark is followed by an empty",
+            "audio": "audio/tts/en/602e88d1944dab84.mp3"
+          },
+          {
+            "ar": "أَلِف",
+            "audio": "audio/tts/ar/ecdd6a9d9e1fd4df.mp3"
+          },
+          {
+            "say": "So we hold it for two counts. Listen.",
+            "audio": "audio/tts/en/484dc34063e70e77.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2",
+      "say": "Here, the 'i' mark is followed by an empty {ar:يَاء}. Two counts. Listen.",
+      "clip": [
+        "1:7:2",
+        "1:7:2"
+      ],
+      "board": [
+        {
+          "type": "word",
+          "w": "1:7:2",
+          "hl": [
+            2,
+            3
+          ],
+          "under": "al-la-dhee-na"
+        },
+        {
+          "type": "note",
+          "text": "line underneath + ي → ee (2 counts)"
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "Here, the 'i' mark is followed by an empty",
+            "audio": "audio/tts/en/ef1202ff081717a2.mp3"
+          },
+          {
+            "ar": "يَاء",
+            "audio": "audio/tts/ar/e7b73954d894e302.mp3"
+          },
+          {
+            "say": "Two counts. Listen.",
+            "audio": "audio/tts/en/3bd575b1fe689bc8.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3",
+      "say": "And here, the 'u' mark is followed by an empty {ar:وَاو}. Two counts. Listen.",
+      "clip": [
+        "1:7:6",
+        "1:7:6"
+      ],
+      "board": [
+        {
+          "type": "word",
+          "w": "1:7:6",
+          "hl": [
+            4,
+            5
+          ],
+          "under": "al-magh-ḍoo-bi"
+        },
+        {
+          "type": "note",
+          "text": "curl on top + و → oo (2 counts)"
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "And here, the 'u' mark is followed by an empty",
+            "audio": "audio/tts/en/06b89bb7ff34ee7f.mp3"
+          },
+          {
+            "ar": "وَاو",
+            "audio": "audio/tts/ar/bc26b60c3a707bf6.mp3"
+          },
+          {
+            "say": "Two counts. Listen.",
+            "audio": "audio/tts/en/3bd575b1fe689bc8.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "The tiny alif",
+      "say": "Sometimes the {ar:أَلِف} is written as a tiny standing line above the letter, like here. It works exactly the same. Two counts. Listen.",
+      "clip": [
+        "1:4:1",
+        "1:4:1"
+      ],
+      "board": [
+        {
+          "type": "word",
+          "w": "1:4:1",
+          "hl": [
+            0,
+            1
+          ],
+          "under": "maa-li-ki"
+        },
+        {
+          "type": "note",
+          "text": "tiny standing line = a small ا → still 2 counts"
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "Sometimes the",
+            "audio": "audio/tts/en/e267b4199d37b1e3.mp3"
+          },
+          {
+            "ar": "أَلِف",
+            "audio": "audio/tts/ar/ecdd6a9d9e1fd4df.mp3"
+          },
+          {
+            "say": "is written as a tiny standing line above the letter, like here. It works exactly the same. Two counts. Listen.",
+            "audio": "audio/tts/en/36f8d7486dcde7ca.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Careful",
+      "say": "Two mistakes to avoid. Don't cut the stretch short. And don't drag it out. Two counts, every time.",
+      "board": [
+        {
+          "type": "compare",
+          "items": [
+            {
+              "t": "ma-liki  (too short)",
+              "ok": false
+            },
+            {
+              "t": "maaaa-liki  (too long)",
+              "ok": false
+            },
+            {
+              "t": "maa-liki  (2 counts)",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "Two mistakes to avoid. Don't cut the stretch short. And don't drag it out. Two counts, every time.",
+            "audio": "audio/tts/en/79c33a36b47678ac.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Summary",
+      "say": "Let's sum up. The stretching letters are {ar:أَلِف}, {ar:وَاو}, and {ar:يَاء}. When the mark before them matches, and they carry no mark themselves, hold the sound for two counts. This is called the natural {ar:مَدّ}.",
+      "board": [
+        {
+          "type": "letters",
+          "items": [
+            "ا",
+            "و",
+            "ي"
+          ],
+          "small": true
+        },
+        {
+          "type": "formula",
+          "parts": [
+            "matching mark",
+            "+",
+            "empty ا و ي"
+          ],
+          "result": "hold for 2 counts ☝️☝️"
+        },
+        {
+          "type": "note",
+          "text": "Its name: the natural madd (madd ṭabīʿī)"
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "Let's sum up. The stretching letters are",
+            "audio": "audio/tts/en/38cdf5601c617b0b.mp3"
+          },
+          {
+            "ar": "أَلِف",
+            "audio": "audio/tts/ar/ecdd6a9d9e1fd4df.mp3"
+          },
+          {
+            "ar": "وَاو",
+            "audio": "audio/tts/ar/bc26b60c3a707bf6.mp3"
+          },
+          {
+            "say": "and",
+            "audio": "audio/tts/en/07100d1edbd279d6.mp3"
+          },
+          {
+            "ar": "يَاء",
+            "audio": "audio/tts/ar/e7b73954d894e302.mp3"
+          },
+          {
+            "say": "When the mark before them matches, and they carry no mark themselves, hold the sound for two counts. This is called the natural",
+            "audio": "audio/tts/en/63f3b131cd9a6f86.mp3"
+          },
+          {
+            "ar": "مَدّ",
+            "audio": "audio/tts/ar/aae5aafb671ca8c4.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "type": "recite",
+      "heading": "Recitation",
+      "ayahs": [
+        "1:2",
+        "1:3",
+        "1:4",
+        "1:5"
+      ],
+      "highlight": true,
+      "say": "Now, recitation time. Every natural stretch is highlighted. Follow along, and hold each one for two counts with the reciter. The longer stretches at the end of each verse are a different rule. That is the next lesson.",
+      "note": "Highlighted = natural stretch (2 counts). In the name of Allah the stretch isn't written in this script, but it's there.",
+      "speech": {
+        "en": [
+          {
+            "say": "Now, recitation time. Every natural stretch is highlighted. Follow along, and hold each one for two counts with the reciter. The longer stretches at the end of each verse are a different rule. That is the next lesson.",
+            "audio": "audio/tts/en/49826d22d7639f48.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "type": "recite",
+      "heading": "Your turn",
+      "ayahs": [
+        "1:6",
+        "1:7"
+      ],
+      "highlight": false,
+      "say": "Now it's your turn. Nothing is highlighted this time. Listen, and try to spot the natural stretches yourself. Then tap Show answers.",
+      "note": "Can you find them? There are 4.",
+      "speech": {
+        "en": [
+          {
+            "say": "Now it's your turn. Nothing is highlighted this time. Listen, and try to spot the natural stretches yourself. Then tap Show answers.",
+            "audio": "audio/tts/en/07d450d367396477.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Well done",
+      "say": "Well done. Practise this every day, even for a little while. See you in lesson two.",
+      "board": [
+        {
+          "type": "formula",
+          "parts": [
+            "matching mark",
+            "+",
+            "empty ا و ي"
+          ],
+          "result": "hold for 2 counts ☝️☝️"
+        },
+        {
+          "type": "note",
+          "text": "Practise a little every day."
+        }
+      ],
+      "speech": {
+        "en": [
+          {
+            "say": "Well done. Practise this every day, even for a little while. See you in lesson two.",
+            "audio": "audio/tts/en/39d4eab65802337f.mp3"
+          }
+        ]
+      }
+    }
+  ]
+}

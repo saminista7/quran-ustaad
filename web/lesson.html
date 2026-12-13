@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quran Ustaad · Lesson</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lesson.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="./" class="back" aria-label="Back">←</a>
+    <span id="lessonTitle"></span>
+    <span id="count" class="count"></span>
+  </header>
+
+  <main id="board" class="board" aria-live="polite">
+    <div id="start" class="start">
+      <h1 id="startTitle">Loading…</h1>
+      <button id="startBtn" class="chalk-btn" disabled>▶ Start lesson</button>
+    </div>
+  </main>
+
+  <p id="caption" class="caption"></p>
+
+  <footer class="ctrl">
+    <button id="prev" aria-label="Previous">◀</button>
+    <button id="replay" aria-label="Repeat">↻</button>
+    <button id="pause" aria-label="Pause">⏸</button>
+    <button id="next" aria-label="Next">▶</button>
+  </footer>
+
+  <script src="lesson.js"></script>
+</body>
+</html>

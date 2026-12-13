@@ -1,0 +1,506 @@
+{
+  "lang": "en",
+  "ui": {
+    "listen_first": "First, listen to the whole part",
+    "listen_say": "First, listen carefully.",
+    "slowly_say": "Once more, slowly.",
+    "repeated": "Same rule appears {n} times here"
+  },
+  "speak_replace": {
+    "–": " to ",
+    "½": " and a half",
+    "·": ",",
+    "'al'": "al"
+  },
+  "vowels": {
+    "a": "'a' mark (line on top)",
+    "i": "'i' mark (line underneath)",
+    "u": "'u' mark (curl on top)"
+  },
+  "why": {
+    "shadda": "a shadda",
+    "sukun": "a sukun"
+  },
+  "letters": {
+    "ا": "alif",
+    "DAGGER": "tiny alif (ـٰ)",
+    "ب": "bā",
+    "ت": "tā",
+    "ث": "thā",
+    "ج": "jīm",
+    "ح": "ḥā (deep h)",
+    "خ": "khā",
+    "د": "dāl",
+    "ذ": "dhāl",
+    "ر": "rā",
+    "ز": "zāy",
+    "س": "sīn",
+    "ش": "shīn",
+    "ص": "ṣād",
+    "ض": "ḍād",
+    "ط": "ṭā",
+    "ظ": "ẓā",
+    "ع": "ʿayn",
+    "غ": "ghayn",
+    "ف": "fā",
+    "ق": "qāf",
+    "ك": "kāf",
+    "ل": "lām",
+    "م": "mīm",
+    "ن": "nūn",
+    "ه": "hā (light h)",
+    "و": "wāw",
+    "ي": "yā",
+    "ٱ": "hamzat al-wasl",
+    "ء": "hamza",
+    "أ": "hamza",
+    "إ": "hamza",
+    "ؤ": "hamza",
+    "ئ": "hamza"
+  },
+  "makhraj": {
+    "ح": "From the middle of the throat: tighten the throat a little and push air out smoothly. It is a strong breathy 'ḥ', not the light ه.",
+    "ع": "From the middle of the throat: squeeze the throat and let your voice pass through. It is not a plain 'a' and not a hamza.",
+    "ه": "From the deepest part of the throat: a light, airy 'h'. Don't turn it into ح.",
+    "ء": "From the deepest part of the throat: a clean, crisp stop of the voice. Don't make it ʿayn.",
+    "أ": "From the deepest part of the throat: a clean, crisp stop of the voice. Don't make it ʿayn.",
+    "إ": "From the deepest part of the throat: a clean, crisp stop of the voice. Don't make it ʿayn.",
+    "ذ": "Tip of the tongue touches the edges of the upper front teeth, with voice, like 'th' in 'this'. Not ز and not د.",
+    "ث": "Tip of the tongue touches the edges of the upper front teeth, without voice, like 'th' in 'think'. Not س.",
+    "ز": "Tip of the tongue near the lower front teeth, a buzzing 'z'. Not ذ and not j.",
+    "خ": "From the top of the throat (closest to the mouth): a rough, heavy 'kh'.",
+    "غ": "From the top of the throat (closest to the mouth): a voiced, heavy, gargling 'gh'.",
+    "ص": "Tip of the tongue near the lower front teeth, a heavy whistling 's' with a full mouth. Not the light س.",
+    "ض": "Side of the tongue presses against the upper back teeth. A heavy, unique letter: not د and not ظ.",
+    "ط": "Tip of the tongue against the gum behind the upper front teeth, heavy and strong. Not the light ت.",
+    "ق": "Back of the tongue against the soft palate (deeper than ك), heavy.",
+    "ظ": "Tip of the tongue at the edges of the upper front teeth, voiced and heavy. Not ز and not ض."
+  },
+  "rules": {
+    "HAMZAT_WASL_START": {
+      "title": "Joining alif (pronounced)",
+      "speak": "This {{ar:أَلِف}} with the small loop on top is a joining alif. You are starting to read here, so you pronounce it, with the {vowel_name}. It is called {{ar:هَمْزَةُ الْوَصْل}}.",
+      "formula": {
+        "parts": [
+          "ٱ",
+          "+",
+          "starting here"
+        ],
+        "result": "pronounce it"
+      }
+    },
+    "HAMZAT_WASL_SILENT": {
+      "title": "Joining alif (silent)",
+      "speak": "This {{ar:أَلِف}} with the small loop on top is a joining alif. Here it is silent, because we are reading on from the word before. So skip it, and join the two words. It is called {{ar:هَمْزَةُ الْوَصْل}}.",
+      "formula": {
+        "parts": [
+          "ٱ",
+          "+",
+          "reading on"
+        ],
+        "result": "silent: skip it"
+      }
+    },
+    "LAM_SHAMSIYYAH": {
+      "title": "Silent l (lām shamsiyyah)",
+      "speak": "Here we do not pronounce the {{ar:لَام}}, because the letter after it, {next}, has a shadda, the small w sign. Instead, we say {next} twice. This is called {{ar:لَام شَمْسِيَّة}}.",
+      "formula": {
+        "parts": [
+          "ل",
+          "+",
+          "{next}ّ"
+        ],
+        "result": "skip ل · double {next}"
+      }
+    },
+    "LAM_QAMARIYYAH": {
+      "title": "Clear l (lām qamariyyah)",
+      "speak": "Here the {{ar:لَام}} has a sukun, the small circle. So we pronounce it clearly, and then {next}. This is called {{ar:لَام قَمَرِيَّة}}.",
+      "formula": {
+        "parts": [
+          "لْ",
+          "+",
+          "{next}"
+        ],
+        "result": "say the l clearly"
+      }
+    },
+    "LAFZ_JALALAH_LIGHT": {
+      "title": "The name Allah: light l",
+      "speak": "This is the name {{ar:اللَّه}}. Here its l is light and thin, because the sound just before it is an 'i'. And we hold it for two counts.",
+      "formula": {
+        "parts": [
+          "'i' sound",
+          "+",
+          "ٱللَّه"
+        ],
+        "result": "light l"
+      },
+      "length": "2 counts"
+    },
+    "LAFZ_JALALAH_HEAVY": {
+      "title": "The name Allah: heavy l",
+      "speak": "This is the name {{ar:اللَّه}}. Here its l is heavy, said with a full mouth, because the sound just before it is an 'a' or a 'u'. And we hold it for two counts.",
+      "formula": {
+        "parts": [
+          "'a' or 'u' sound",
+          "+",
+          "ٱللَّه"
+        ],
+        "result": "heavy l"
+      },
+      "length": "2 counts"
+    },
+    "TASHDEED": {
+      "title": "Doubled letter (shadda)",
+      "speak": "Here {letter} has a shadda, the small w sign. A shadda means the letter is doubled: the first one has a sukun, and the second one carries the mark. So we say it twice, and press on it.",
+      "formula": {
+        "parts": [
+          "{letter}ّ",
+          "=",
+          "{letter}ْ + {letter}"
+        ],
+        "result": "say it twice"
+      }
+    },
+    "GHUNNAH_MUSHADDAD": {
+      "title": "Nasal hum (ghunnah)",
+      "speak": "Here {letter} has a shadda, the small w sign. Whenever this letter has a shadda, we hum through the nose for two counts. This is called {{ar:غُنَّة}}.",
+      "formula": {
+        "parts": [
+          "{letter}ّ"
+        ],
+        "result": "hum through the nose"
+      },
+      "length": "2 counts"
+    },
+    "NOON_IZHAR": {
+      "title": "Clear n (iẓhār)",
+      "speak": "Here we pronounce the {{ar:نُون}} sound clearly, with no humming, because the letter after it, {next}, comes from the throat. This is called {{ar:إِظْهَار}}.",
+      "formula": {
+        "parts": [
+          "نْ",
+          "+",
+          "{next} (throat letter)"
+        ],
+        "result": "clear n, no hum"
+      }
+    },
+    "NOON_IKHFA": {
+      "title": "Hidden n (ikhfāʾ)",
+      "speak": "Here we hide the {{ar:نُون}} sound, and hum through the nose for two counts, because the letter after it is {next}. This is called {{ar:إِخْفَاء}}.",
+      "formula": {
+        "parts": [
+          "نْ",
+          "+",
+          "{next}"
+        ],
+        "result": "hide the n · hum"
+      },
+      "length": "2 counts"
+    },
+    "NOON_IQLAB": {
+      "title": "n becomes m (iqlāb)",
+      "speak": "Here the {{ar:نُون}} sound turns into a {{ar:مِيم}}, with a hum for two counts, because the letter after it is {{ar:بَاء}}. This is called {{ar:إِقْلَاب}}.",
+      "formula": {
+        "parts": [
+          "نْ",
+          "+",
+          "ب"
+        ],
+        "result": "n turns into m · hum"
+      },
+      "length": "2 counts"
+    },
+    "NOON_IDGHAM_GHUNNAH": {
+      "title": "Merging with a hum (idghām)",
+      "speak": "Here the {{ar:نُون}} sound merges into the next letter, {next}, with a hum for two counts. This is called {{ar:إِدْغَام}}, with {{ar:غُنَّة}}.",
+      "formula": {
+        "parts": [
+          "نْ",
+          "+",
+          "{next}"
+        ],
+        "result": "merge into {next} · hum"
+      },
+      "length": "2 counts"
+    },
+    "NOON_IDGHAM_NO_GHUNNAH": {
+      "title": "Merging without a hum (idghām)",
+      "speak": "Here the {{ar:نُون}} sound merges completely into the next letter, {next}, with no hum at all. This is called {{ar:إِدْغَام}}, without {{ar:غُنَّة}}.",
+      "formula": {
+        "parts": [
+          "نْ",
+          "+",
+          "{next}"
+        ],
+        "result": "merge into {next}, no hum"
+      }
+    },
+    "MEEM_IZHAR": {
+      "title": "Clear m (iẓhār shafawī)",
+      "speak": "Here the {{ar:مِيم}} has a sukun, the small circle. We pronounce it clearly, with no humming, because the letter after it is {next}. This is called {{ar:إِظْهَار شَفَوِي}}.",
+      "formula": {
+        "parts": [
+          "مْ",
+          "+",
+          "{next}"
+        ],
+        "result": "clear m, no hum"
+      }
+    },
+    "MEEM_IZHAR_WF": {
+      "title": "Clear m: be careful (iẓhār shafawī)",
+      "speak": "Here the {{ar:مِيم}} has a sukun, the small circle. We pronounce it clearly, with no humming. Be extra careful here: before {next}, the lips are almost in the same place, so people often hide the m by mistake. This is called {{ar:إِظْهَار شَفَوِي}}.",
+      "formula": {
+        "parts": [
+          "مْ",
+          "+",
+          "{next}"
+        ],
+        "result": "clear m: don't hide it"
+      }
+    },
+    "MEEM_IKHFA": {
+      "title": "Hidden m (ikhfāʾ shafawī)",
+      "speak": "Here we hide the {{ar:مِيم}}, with a hum for two counts, because the letter after it is {{ar:بَاء}}. This is called {{ar:إِخْفَاء شَفَوِي}}.",
+      "formula": {
+        "parts": [
+          "مْ",
+          "+",
+          "ب"
+        ],
+        "result": "hide the m · hum"
+      },
+      "length": "2 counts"
+    },
+    "MEEM_IDGHAM": {
+      "title": "Merging two m's (idghām shafawī)",
+      "speak": "Here the {{ar:مِيم}} is followed by another {{ar:مِيم}}. The two merge into one, with a hum for two counts. This is called {{ar:إِدْغَام شَفَوِي}}.",
+      "formula": {
+        "parts": [
+          "مْ",
+          "+",
+          "م"
+        ],
+        "result": "one doubled m · hum"
+      },
+      "length": "2 counts"
+    },
+    "QALQALAH_SUGHRA": {
+      "title": "Bounce (qalqalah)",
+      "speak": "Here {letter} has a sukun, the small circle, and it is one of the five bouncing letters. So we give it a light bounce, so it doesn't disappear. This is called {{ar:قَلْقَلَة}}.",
+      "formula": {
+        "parts": [
+          "{letter}ْ",
+          "∈",
+          "ق ط ب ج د"
+        ],
+        "result": "light bounce"
+      }
+    },
+    "QALQALAH_KUBRA": {
+      "title": "Strong bounce (qalqalah)",
+      "speak": "We stop on {letter}, and it is one of the five bouncing letters. So we give it a clear, strong bounce. This is called {{ar:قَلْقَلَة}}.",
+      "formula": {
+        "parts": [
+          "stop on {letter}",
+          "∈",
+          "ق ط ب ج د"
+        ],
+        "result": "strong bounce"
+      }
+    },
+    "MADD_TABII": {
+      "title": "Natural stretch (madd ṭabīʿī)",
+      "speak": "Here we hold the sound for two counts, because the {vowel_name} is followed by an empty {letter_name}. This is called the natural {{ar:مَدّ}}.",
+      "formula": {
+        "parts": [
+          "matching mark",
+          "+",
+          "empty {letter}"
+        ],
+        "result": "hold the sound"
+      },
+      "length": "2 counts"
+    },
+    "MADD_MUTTASIL": {
+      "title": "Connected stretch (madd muttaṣil)",
+      "speak": "Here we hold the sound longer, for four or five counts, because the stretching letter is followed by a {{ar:هَمْزَة}} in the same word. This is called {{ar:مَدّ مُتَّصِل}}.",
+      "formula": {
+        "parts": [
+          "ا و ي",
+          "+",
+          "ء in the same word"
+        ],
+        "result": "hold longer"
+      },
+      "length": "4–5 counts"
+    },
+    "MADD_MUNFASIL": {
+      "title": "Separated stretch (madd munfaṣil)",
+      "speak": "Here we hold the sound longer, for four or five counts, because this word ends with a stretching letter, and the next word begins with a {{ar:هَمْزَة}}. This is called {{ar:مَدّ مُنْفَصِل}}.",
+      "formula": {
+        "parts": [
+          "ا و ي",
+          "+",
+          "ء in the next word"
+        ],
+        "result": "hold longer"
+      },
+      "length": "4–5 counts"
+    },
+    "MADD_LAZIM": {
+      "title": "The longest stretch (madd lāzim)",
+      "speak": "Here we hold the sound for six counts, the longest stretch there is, because the stretching letter is followed by {next} with {why_name}. Remember, a shadda has a sukun hidden inside it. This is called {{ar:مَدّ لَازِم}}.",
+      "formula": {
+        "parts": [
+          "ا و ي",
+          "+",
+          "letter with ◌ْ or ◌ّ"
+        ],
+        "result": "the longest stretch"
+      },
+      "length": "6 counts"
+    },
+    "MADD_ARID": {
+      "title": "Stretch before a stop (madd ʿāriḍ)",
+      "speak": "We are stopping here. So the last letter, {next}, loses its mark and goes silent. Because of that, the stretching letter before it can be held for two, four, or six counts. Pick one length, and keep it at every stop. This is called {{ar:مَدّ عَارِض لِلسُّكُون}}.",
+      "formula": {
+        "parts": [
+          "ا و ي",
+          "+",
+          "stop on {next}"
+        ],
+        "result": "hold, same length at every stop"
+      },
+      "length": "2, 4 or 6 counts"
+    },
+    "MADD_DROPPED": {
+      "title": "Stretch dropped when joining",
+      "speak": "Here we do not stretch the {letter_name}, because the next word begins with a joining alif, and we are reading on. The two words join together, so the stretch drops away.",
+      "formula": {
+        "parts": [
+          "ا و ي",
+          "+",
+          "ٱ (reading on)"
+        ],
+        "result": "no stretch"
+      },
+      "length": "not stretched"
+    },
+    "MADD_LEEN": {
+      "title": "Soft stretch at a stop (madd līn)",
+      "speak": "We stop on the next letter. This {letter} has a sukun, the small circle, after an 'a' sound, so it can be held softly for two, four, or six counts. This is called {{ar:مَدّ لِين}}.",
+      "formula": {
+        "parts": [
+          "'a' mark",
+          "+",
+          "{letter}ْ",
+          "+",
+          "stop"
+        ],
+        "result": "soft stretch"
+      },
+      "length": "2, 4 or 6 counts"
+    },
+    "LEEN": {
+      "title": "Soft letter (līn)",
+      "speak": "Here {letter} has a sukun, the small circle, after an 'a' sound. We glide over it softly, and we do not stretch it. This is called a {{ar:لِين}} letter.",
+      "formula": {
+        "parts": [
+          "'a' mark",
+          "+",
+          "{letter}ْ"
+        ],
+        "result": "soft glide, no stretch"
+      }
+    },
+    "SAKIN": {
+      "title": "No vowel (sukūn)",
+      "speak": "Here {letter} has a sukun, the small circle. That means no vowel. We close the sound on this letter and move on, without adding anything after it.",
+      "formula": {
+        "parts": [
+          "{letter}ْ"
+        ],
+        "result": "no vowel: close the sound"
+      }
+    },
+    "RA_HEAVY": {
+      "title": "Heavy r",
+      "speak": "This {{ar:رَاء}} is heavy, said with a full mouth, because it carries the {vowel_name}.",
+      "formula": {
+        "parts": [
+          "ر",
+          "+",
+          "'a' or 'u' mark"
+        ],
+        "result": "heavy r"
+      }
+    },
+    "RA_LIGHT": {
+      "title": "Light r",
+      "speak": "This {{ar:رَاء}} is light and thin, because it carries the 'i' mark, the line underneath.",
+      "formula": {
+        "parts": [
+          "ر",
+          "+",
+          "'i' mark"
+        ],
+        "result": "light r"
+      }
+    },
+    "RA_HEAVY_PREV": {
+      "title": "Heavy r",
+      "speak": "This {{ar:رَاء}} has no vowel of its own here, so we look at the letter before it. That one has the {vowel_name}. So the r is heavy, said with a full mouth.",
+      "formula": {
+        "parts": [
+          "'a' or 'u' before",
+          "+",
+          "رْ"
+        ],
+        "result": "heavy r"
+      }
+    },
+    "RA_LIGHT_PREV": {
+      "title": "Light r",
+      "speak": "This {{ar:رَاء}} has no vowel of its own here, so we look at what comes before it. That is an 'i' sound. So the r is light and thin.",
+      "formula": {
+        "parts": [
+          "'i' before",
+          "+",
+          "رْ"
+        ],
+        "result": "light r"
+      }
+    },
+    "HEAVY_LETTER": {
+      "title": "Heavy letter",
+      "speak": "{letter} is one of the seven heavy letters. It is always said with a full mouth. {makhraj}",
+      "formula": {
+        "parts": [
+          "{letter}",
+          "∈",
+          "خ ص ض غ ط ق ظ"
+        ],
+        "result": "always heavy"
+      }
+    },
+    "MAKHRAJ": {
+      "title": "How to say {letter_name}",
+      "speak": "Here is how to say {letter}. {makhraj}"
+    },
+    "WAQF": {
+      "title": "Stopping at the end",
+      "speak": "We stop here, at the end of the verse. So we drop the last mark, and end on {letter} with no vowel.",
+      "formula": {
+        "parts": [
+          "last mark",
+          "+",
+          "stop"
+        ],
+        "result": "drop it"
+      }
+    }
+  }
+}
